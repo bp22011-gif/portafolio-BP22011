@@ -1,0 +1,301 @@
+/* ===========================================
+   NUEVO DISEÑO: DARK MODE PROFESIONAL
+   Alto contraste, limpio y moderno.
+=========================================== */
+
+/* Variables CSS para el nuevo tema (Deben coincidir con index.css y conclusiones.css) */
+:root {
+  --dark-bg: #1a1a1a;        /* Fondo principal */
+  --card-bg: #282828;        /* Fondo de tarjetas/secciones */
+  --card-border: #444444;    /* Borde de tarjetas */
+  --accent-color: #00bcd4;   /* Color de acento principal (Cyan) */
+  --accent-light: #4dd0e1;
+  --text-color: #ffffff;
+  --text-secondary: #aaaaaa;
+
+  /* Colores secundarios (para los diferentes tipos de logros) */
+  --personal-color: #8b5cf6; /* Morado para Personal */
+  --academico-color: #f59e0b; /* Naranja para Académico */
+  --tecnologico-color: #10b981; /* Verde para Tecnológico */
+
+  /* Espaciado (Debe coincidir con otros archivos) */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+}
+
+/* ===========================================
+   LOGROS GRID
+=========================================== */
+
+.logros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.logro-card {
+  /* Fondo sólido, elimina glass morphism */
+  background: var(--card-bg);
+  border-radius: 10px; /* Esquinas menos redondeadas */
+  padding: var(--spacing-xl);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  backdrop-filter: none; /* Elimina el desenfoque */
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.logro-card.visible { opacity: 1; transform: translateY(0); }
+.logro-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); 
+}
+
+/* Modificadores de color */
+.logro-card.personal { border-left: 5px solid var(--personal-color); }
+.logro-card.personal:hover { border-color: var(--personal-color); }
+
+.logro-card.academico { border-left: 5px solid var(--academico-color); }
+.logro-card.academico:hover { border-color: var(--academico-color); }
+
+.logro-card.tecnologico { border-left: 5px solid var(--tecnologico-color); }
+.logro-card.tecnologico:hover { border-color: var(--tecnologico-color); }
+
+.logro-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--card-border);
+}
+
+.logro-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: var(--accent-color); /* Icono unificado con acento */
+  box-shadow: 0 4px 10px rgba(0, 188, 212, 0.4);
+  flex-shrink: 0;
+}
+
+.logro-icon i {
+  font-size: 1.5rem;
+  color: var(--dark-bg);
+}
+
+.logro-title-wrapper {
+  flex-grow: 1;
+}
+
+.logro-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  margin: 0;
+}
+
+.logro-date {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.logro-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.logro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--spacing-sm);
+}
+
+.tag-item {
+  padding: 6px 12px;
+  background: var(--dark-bg);
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid var(--card-border);
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.tag-item i {
+    margin-right: 5px;
+    color: var(--accent-color);
+}
+
+.tag-item:hover {
+    background: #3a3a3a;
+}
+
+/* ===========================================
+   VISION SECTION
+=========================================== */
+
+.vision-section {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: var(--spacing-xl);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    backdrop-filter: none;
+}
+
+.vision-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.vision-item {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: flex-start;
+  padding: var(--spacing-lg);
+  background: var(--dark-bg);
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  transition: all 0.3s ease;
+}
+
+.vision-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-color);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.vision-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-color);
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 188, 212, 0.4);
+  flex-shrink: 0;
+}
+
+.vision-icon i { 
+    font-size: 1.8rem; 
+    color: var(--dark-bg); 
+}
+.vision-title { 
+    font-size: 1.5rem; 
+    font-weight: 600; 
+    color: var(--accent-light); 
+    margin: 0 0 var(--spacing-sm); 
+}
+.vision-text { 
+    font-size: 1.1rem; 
+    line-height: 1.6; 
+    color: var(--text-secondary); 
+    margin: 0; 
+}
+
+/* ===========================================
+   META FINAL SECTION (Bloque Final)
+=========================================== */
+
+.meta-final {
+  display: flex; 
+  gap: var(--spacing-lg);
+  padding: var(--spacing-xl);
+  background: var(--dark-bg);
+  border-radius: 10px;
+  border: 2px solid var(--accent-color); /* Borde de acento fuerte */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  align-items: center;
+}
+
+.meta-icon {
+  width: 70px; 
+  height: 70px;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  background: var(--accent-color);
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 188, 212, 0.5);
+  flex-shrink: 0;
+}
+
+.meta-icon i {
+  font-size: 2.5rem;
+  color: var(--dark-bg);
+}
+
+.meta-text-content {
+  flex-grow: 1;
+}
+
+.meta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-light);
+  margin-bottom: var(--spacing-sm);
+}
+
+.meta-text {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* ===========================================
+   RESPONSIVE (Ajustes para móviles)
+=========================================== */
+
+@media (max-width: 768px) {
+  .logros-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .logro-card {
+    padding: var(--spacing-lg);
+  }
+  
+  .logro-title {
+    font-size: 1.4rem;
+  }
+  
+  .logro-description {
+    font-size: 1rem;
+  }
+  
+  .vision-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .meta-final {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .meta-icon {
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .meta-title {
+    font-size: 1.8rem;
+  }
+  
+  .meta-text {
+    font-size: 1rem;
+  }
+}

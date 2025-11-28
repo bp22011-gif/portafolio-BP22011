@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contexto Educativo - Juan Carlos Balcarcel Pérez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="contexto_educativo.css">
+</head>
+<body>
+    
+    <!-- App Container -->
+    <section id="app" class="logged-in">
+        
+        <!-- Background -->
+        <section id="app-background">
+            <div id="app-background-image" class="background-image"></div>
+        </section>
+        
+        <!-- Main Menu -->
+        <main id="app-menu">
+            <section id="app-menu-content-wrapper">
+                <article id="app-menu-content">
+                    
+                    <!-- Header con Logo y Hora -->
+                    <header id="app-menu-content-header">
+                        <article class="header-left">
+                            <!-- Logo Universidad -->
+                            <figure class="logo-placeholder small">
+                                <img src="LogoUes.png" alt="Logo Universidad de El Salvador" class="logo-image">
+                            </figure>
+                            <section class="header-info">
+                                <span class="time" id="time-menu">5:45</span>
+                                <span class="university-text">Universidad de El Salvador</span>
+                            </section>
+                        </article>
+                        <article class="header-right">
+                            <a href="index.html" class="user-status-button clear-button">
+                                <i class="fa-solid fa-house"></i>
+                            </a>
+                        </article>
+                    </header>
+                    
+                    <!-- Navigation Bar - Fixed -->
+                    <nav id="main-nav">
+                        <a href="objetivos.html" class="nav-item clear-button active">Objetivos de la práctica docente</a>
+                        <a href="planeacion.html" class="nav-item clear-button">Planeación y organización</a>
+                        <a href="planificaciones.html" class="nav-item clear-button">Planificaciones de clases</a>
+                        <a href="evidencias.html" class="nav-item clear-button">Evidencias de la práctica docente</a>
+                        <a href="diario.html" class="nav-item clear-button">Diario reflexivo semanal</a>
+                        <a href="instrumentos.html" class="nav-item clear-button">Instrumentos aplicados y resultados</a>
+                        <a href="evaluacion.html" class="nav-item clear-button">Evaluación y retroalimentación</a>
+                        <a href="mejora.html" class="nav-item clear-button">Propuesta de mejora</a>
+                        <a href="recursos.html" class="nav-item clear-button">Recursos tecnológicos aplicados</a>
+                      
+                    </nav>
+                    
+                    <!-- Sub Navigation Bar -->
+                    <nav id="sub-nav">
+                        <div class="border-effect"></div>
+                        <ul>
+                            <li id="objetivos-tab">
+                                <a href="objetivos.html" class="sub-nav-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 2C6.49 2 2 6.49 2 12C2 17.51 6.49 22 12 22C17.51 22 22 17.51 22 12C22 6.49 17.51 2 12 2ZM16.78 9.7L11.11 15.37C10.97 15.51 10.78 15.59 10.58 15.59C10.38 15.59 10.19 15.51 10.05 15.37L7.22 12.54C6.93 12.25 6.93 11.77 7.22 11.48C7.51 11.19 7.99 11.19 8.28 11.48L10.58 13.78L15.72 8.64C16.01 8.35 16.49 8.35 16.78 8.64C17.07 8.93 17.07 9.4 16.78 9.7Z" stroke-width="1.5"/>
+                                    </svg>
+                                    <p>Objetivos</p>
+                                </a>
+                            </li>
+                            <li id="contexto-tab" class="active">
+                                <a href="contexto_educativo.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 14C13.6569 14 15 12.6569 15 11C15 9.34315 13.6569 8 12 8C10.3431 8 9 9.34315 9 11C9 12.6569 10.3431 14 12 14Z" stroke-width="1.5"/>
+                                        <path d="M3.62001 8.49C5.59001 -0.169998 18.42 -0.159997 20.38 8.5C21.53 13.58 18.37 17.88 15.6 20.54C13.59 22.48 10.41 22.48 8.39001 20.54C5.63001 17.88 2.47001 13.57 3.62001 8.49Z" stroke-width="1.5"/>
+                                    </svg>
+                                    <p>Contexto educativo</p>
+                                </a>
+                            </li>
+                            <li id="recursos-tab">
+                                <a href="recursos_tecnologicos.html" class="sub-nav-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9.5 13.7502C9.5 14.7202 10.25 15.5002 11.17 15.5002H13.05C13.85 15.5002 14.5 14.8202 14.5 13.9702C14.5 13.0602 14.1 12.7302 13.51 12.5202L10.5 11.4702C9.91 11.2602 9.51001 10.9402 9.51001 10.0202C9.51001 9.18023 10.16 8.49023 10.96 8.49023H12.84C13.76 8.49023 14.51 9.27023 14.51 10.2402" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 7.5V16.5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M17 3V7H21" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M22 2L17 7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Recursos tecnológicos</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <!-- Content Sections -->
+                    <section id="page-content">
+                        
+                        <!-- Contexto Educativo Content -->
+                        <article id="contexto-content" class="tab-content active">
+                            <section class="content-section">
+                                <header class="section-header">
+                                    <i class="fa-solid fa-school"></i>
+                                    <h2 class="section-title">Contexto Educativo</h2>
+                                </header>
+                                
+                                <!-- Descripción de la institución -->
+                                <article class="section-content glass-morphism">
+                                    <h3 class="subsection-title"><i class="fa-solid fa-building-columns"></i> Descripción de la Institución Educativa</h3>
+                                    
+                                    <section class="contexto-item">
+                                        <div class="contexto-icon">
+                                            <i class="fa-solid fa-building"></i>
+                                        </div>
+                                        <div class="contexto-info">
+                                            <h4>Edificios y Pabellones</h4>
+                                            <p>El instituto cuenta con diversos pabellones y áreas académicas y administrativas, organizados para facilitar el desarrollo de las actividades educativas y de gestión.</p>
+                                        </div>
+                                    </section>
+                                    
+                                    <section class="contexto-item">
+                                        <div class="contexto-icon">
+                                            <i class="fa-solid fa-flask"></i>
+                                        </div>
+                                        <div class="contexto-info">
+                                            <h4>Laboratorios</h4>
+                                            <p>Se encuentran disponibles laboratorios destinados a las ciencias, que permiten a los estudiantes realizar prácticas en asignaturas como química, física y biología.</p>
+                                        </div>
+                                    </section>
+                                    
+                                    <section class="contexto-item">
+                                        <div class="contexto-icon">
+                                            <i class="fa-solid fa-computer"></i>
+                                        </div>
+                                        <div class="contexto-info">
+                                            <h4>Centros de Cómputo</h4>
+                                            <p>El centro dispone de áreas de informática y tecnología, con equipos de cómputo que apoyan la formación digital y el aprendizaje práctico de los estudiantes.</p>
+                                        </div>
+                                    </section>
+                                    
+                                    <section class="contexto-item">
+                                        <div class="contexto-icon">
+                                            <i class="fa-solid fa-basketball"></i>
+                                        </div>
+                                        <div class="contexto-info">
+                                            <h4>Canchas Deportivas</h4>
+                                            <p>El instituto ofrece espacios deportivos variados, incluyendo canchas de fútbol y baloncesto, además de otras áreas que fomentan la práctica de disciplinas atléticas y recreativas.</p>
+                                        </div>
+                                    </section>
+                                    
+                                    <section class="contexto-item">
+                                        <div class="contexto-icon">
+                                            <i class="fa-solid fa-landmark"></i>
+                                        </div>
+                                        <div class="contexto-info">
+                                            <h4>Hall o Auditorio</h4>
+                                            <p>Existe un amplio hall o auditorio que sirve como escenario para actos culturales, cívicos y académicos, siendo un espacio de encuentro para la comunidad estudiantil y docente.</p>
+                                        </div>
+                                    </section>
+                                </article>
+                                
+                                <!-- Nivel y características del grupo -->
+                                <article class="section-content glass-morphism">
+                                    <h3 class="subsection-title"><i class="fa-solid fa-users"></i> Nivel y Características del Grupo Asignado</h3>
+                                    
+                                    <p class="intro-text">El grupo se distinguió por ser altamente <strong>dinámico y participativo</strong>. Los estudiantes demostraron un notable compromiso con la excelencia académica, evidenciado en la calidad estética y de contenido en sus entregas.</p>
+                                    
+                                    <section class="caracteristica-destacada">
+                                        <div class="caracteristica-icon">
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                        <div class="caracteristica-content">
+                                            <h4>Receptividad y Disciplina</h4>
+                                            <p>Cabe destacar su receptividad ante la retroalimentación pedagógica; siguieron con disciplina las directrices y recomendaciones de la docente titular, <strong>Licda. Nélida Castillo</strong>, y aplicaron buenas prácticas de oratoria durante sus defensas y exposiciones, logrando un ambiente de aprendizaje respetuoso y productivo.</p>
+                                        </div>
+                                    </section>
+                                </article>
+                            </section>
+                        </article>
+                        
+                    </section>
+                    
+                </article>
+            </section>
+        </main>
+        
+    </section>
+    <!-- ═══════════════════════════════════════════════════════════
+     🎨 FOOTER ESPECTACULAR - HTML
+     Copia este código al final de CADA página (antes de </body>)
+     ════════════════════════════════════════════════════════════ -->
+
+<!-- Footer Espectacular -->
+<footer class="spectacular-footer">
+    
+    <!-- Animated Background -->
+    <div class="footer-animated-bg">
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <!-- Las partículas se crean con JavaScript -->
+    </div>
+    
+    <!-- Wave Divider -->
+    <div class="footer-wave">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path class="wave-path" d="M0,0 C150,80 350,0 600,50 C850,100 1050,20 1200,80 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.3"/>
+            <path class="wave-path" d="M0,0 C200,60 400,20 600,70 C800,120 1000,40 1200,90 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.2" 
+                  style="animation-duration: 15s; animation-delay: -5s;"/>
+            <defs>
+                <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#42a5f5;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+    
+    <!-- Footer Content -->
+    <div class="footer-content">
+        
+        <!-- Footer Grid -->
+        <div class="footer-grid">
+            
+            <!-- Universidad -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Universidad
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎓</div>
+                    <div class="footer-item-text">Universidad de El Salvador</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏛️</div>
+                    <div class="footer-item-text">Facultad de Ciencias Naturales y Matematicas</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📚</div>
+                    <div class="footer-item-text">Licenciatura en Informática Educativa</div>
+                </div>
+            </div>
+            
+            <!-- Práctica Docente -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    Práctica Docente
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📖</div>
+                    <div class="footer-item-text">Estudios Sociales</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏫</div>
+                    <div class="footer-item-text">Centro >Esclar Isidro Menéndez de Ahuachapán</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📅</div>
+                    <div class="footer-item-text">Ciclo II - <span class="current-year">2025</span></div>
+                </div>
+            </div>
+            
+            <!-- Información -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Información
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎯</div>
+                    <div class="footer-item-text">Portafolio Digital Docente</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">💼</div>
+                    <div class="footer-item-text">Práctica Profesional</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">✨</div>
+                    <div class="footer-item-text">Evidencias y Reflexiones</div>
+                </div>
+            </div>
+            
+            <!-- Desarrollador -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-code"></i>
+                    Desarrollado por
+                </h3>
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        👨‍💻
+                    </div>
+                    <div class="developer-name">Juan Carlos Balcarcl Pérez</div>
+                    <div class="developer-role">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Estudiante UES
+                    </div>
+                </div>
+                
+              
+            </div>
+            
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <div class="copyright-text">
+                    <i class="fa-regular fa-copyright copyright-icon"></i>
+                    <span class="current-year">2025</span>
+                    <span>Universidad de El Salvador</span>
+                    <span>•</span>
+                    <span>Práctica Docente</span>
+                </div>
+                <div class="copyright-text">
+                   
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+</footer>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" title="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+    <script src="script.js"></script>
+    <script src="objetivos.js"></script>
+</body>
+</html>

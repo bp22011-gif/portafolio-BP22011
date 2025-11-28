@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta de Mejora - Juan Carlos Balcarcel Pérez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="objetivos.css">
+    <link rel="stylesheet" href="mejora.css">
+</head>
+<body>
+    
+    <!-- App Container -->
+    <section id="app" class="logged-in">
+        
+        <!-- Background -->
+        <section id="app-background">
+            <div id="app-background-image" class="background-image"></div>
+        </section>
+        
+        <!-- Main Menu -->
+        <main id="app-menu">
+            <section id="app-menu-content-wrapper">
+                <article id="app-menu-content">
+                    
+                    <!-- Header con Logo y Hora -->
+                    <header id="app-menu-content-header">
+                        <article class="header-left">
+                            <!-- Logo Universidad -->
+                            <figure class="logo-placeholder small">
+                                <img src="LogoUes.png" alt="Logo Universidad de El Salvador" class="logo-image">
+                            </figure>
+                            <section class="header-info">
+                                <span class="time" id="time-menu">5:45</span>
+                                <span class="university-text">Universidad de El Salvador</span>
+                            </section>
+                        </article>
+                        <article class="header-right">
+                            <a href="index.html" class="user-status-button clear-button">
+                                <i class="fa-solid fa-house"></i>
+                            </a>
+                        </article>
+                    </header>
+                    
+                    <!-- Navigation Bar - Fixed -->
+                    <nav id="main-nav">
+                        <a href="objetivos.html" class="nav-item clear-button">Objetivos de la práctica docente</a>
+                        <a href="planeacion.html" class="nav-item clear-button">Planeación y organización</a>
+                        <a href="planificaciones.html" class="nav-item clear-button">Planificaciones de clases</a>
+                        <a href="evidencias.html" class="nav-item clear-button">Evidencias de la práctica docente</a>
+                        <a href="diario.html" class="nav-item clear-button">Diario reflexivo semanal</a>
+                        <a href="instrumentos.html" class="nav-item clear-button">Instrumentos aplicados y resultados</a>
+                        <a href="evaluacion.html" class="nav-item clear-button">Evaluación y retroalimentación</a>
+                        <a href="mejora.html" class="nav-item clear-button active">Propuesta de mejora</a>
+                        <a href="recursos.html" class="nav-item clear-button">Recursos tecnológicos aplicados</a>
+                       
+                    </nav>
+                    
+                    <!-- Sub Navigation Bar -->
+                    <nav id="sub-nav">
+                        <div class="border-effect"></div>
+                        <ul>
+                            <li id="propuesta-tab" class="active">
+                                <a href="mejora.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M15.5 9.75L10.5 14.75L8.5 12.75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Justificación y objetivos</p>
+                                </a>
+                            </li>
+                            <li id="recursos-tab">
+                                <a href="recursos_necesarios.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M3.17 7.44L12 12.55L20.77 7.46M12 21.61V12.54" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M9.93 2.48L4.59 5.45C3.38 6.12 2.39 7.80 2.39 9.18V14.83C2.39 16.21 3.38 17.89 4.59 18.56L9.93 21.53C11.07 22.16 12.94 22.16 14.08 21.53L19.42 18.56C20.63 17.89 21.62 16.21 21.62 14.83V9.18C21.62 7.80 20.63 6.12 19.42 5.45L14.08 2.48C12.93 1.84 11.07 1.84 9.93 2.48Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Recursos necesarios</p>
+                                </a>
+                            </li>
+                            <li id="reflexion-tab">
+                                <a href="reflexion_diseno.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 12H16M12 16V8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Reflexión sobre el diseño</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <!-- Content Section -->
+                    <section id="mejora-content" class="content-section">
+                        
+                        <!-- Hero Header -->
+                        <div class="hero-header">
+                            <div class="hero-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h1 class="main-title">Propuesta de Mejora</h1>
+                            <p class="hero-subtitle">Basada en el diagnóstico inicial</p>
+                        </div>
+                        
+                        <!-- Justificación -->
+                        <div class="justificacion-section">
+                            <div class="section-header">
+                                <div class="section-icon">
+                                    <i class="fa-solid fa-file-lines"></i>
+                                </div>
+                                <h2 class="section-title">Justificación de la Propuesta</h2>
+                            </div>
+                            <div class="justificacion-content">
+                                <p class="justificacion-text">
+                                    La inseguridad en el discurso oral es una barrera que limita la participación activa y el desarrollo de habilidades comunicativas esenciales. La solución no reside en evitar la exposición, sino en crear un "andamiaje" digital que permita al estudiante practicar en un entorno de bajo riesgo antes de enfrentarse al público presencial.
+                                </p>
+                                <p class="justificacion-text">
+                                    Dado que el grupo asignado posee una alta familiaridad y dependencia de sus dispositivos móviles, la estrategia más pertinente es capitalizar esa destreza digital para reforzar una habilidad tradicional (la oratoria), haciendo la práctica más relevante y menos intimidante para la generación actual.
+                                </p>
+                                <div class="justificacion-highlights">
+                                    <div class="highlight-box">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                        <span>Entorno de bajo riesgo</span>
+                                    </div>
+                                    <div class="highlight-box">
+                                        <i class="fa-solid fa-mobile-screen"></i>
+                                        <span>Capitalizar destreza digital</span>
+                                    </div>
+                                    <div class="highlight-box">
+                                        <i class="fa-solid fa-microphone"></i>
+                                        <span>Reforzar oratoria</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tabla de Objetivos y Acciones -->
+                        <div class="objetivos-acciones-section">
+                            <div class="section-header centered">
+                                <h2 class="section-title">Objetivos Específicos y Acciones Concretas</h2>
+                                <p class="section-subtitle">Estrategia integral para el desarrollo de competencias orales</p>
+                            </div>
+                            
+                            <div class="tabla-container">
+                                
+                                <!-- Fila 1 -->
+                                <article class="tabla-fila" data-aos="fade-up">
+                                    <div class="objetivo-cell">
+                                        <div class="objetivo-header">
+                                            <div class="objetivo-numero">01</div>
+                                            <div class="objetivo-icon">
+                                                <i class="fa-solid fa-comments"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="objetivo-title">Fomentar la Fluidez Verbal y la Autoconfianza</h3>
+                                    </div>
+                                    <div class="accion-cell">
+                                        <div class="accion-badge">
+                                            <i class="fa-solid fa-video"></i>
+                                            <span>Módulo de Grabación Asincrónica</span>
+                                        </div>
+                                        <p class="accion-text">
+                                            Solicitar a los estudiantes grabar exposiciones o pitch cortos de 2-3 minutos sobre subtemas de la clase (e.g., un autor literario), utilizando su dispositivo móvil.
+                                        </p>
+                                    </div>
+                                </article>
+                                
+                                <!-- Fila 2 -->
+                                <article class="tabla-fila" data-aos="fade-up" data-aos-delay="100">
+                                    <div class="objetivo-cell">
+                                        <div class="objetivo-header">
+                                            <div class="objetivo-numero">02</div>
+                                            <div class="objetivo-icon">
+                                                <i class="fa-solid fa-user-shield"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="objetivo-title">Reducir el Miedo Escénico y la Inseguridad</h3>
+                                    </div>
+                                    <div class="accion-cell">
+                                        <div class="accion-badge">
+                                            <i class="fa-solid fa-message"></i>
+                                            <span>Plataforma de Retroalimentación Privada</span>
+                                        </div>
+                                        <p class="accion-text">
+                                            Utilizar una herramienta digital segura (como un foro privado en Google Classroom o Padlet) donde el docente (y, opcionalmente, compañeros selectos) puedan dejar comentarios constructivos sobre la grabación, centrados en el tono, la postura y la fluidez, antes de la presentación oficial.
+                                        </p>
+                                    </div>
+                                </article>
+                                
+                                <!-- Fila 3 -->
+                                <article class="tabla-fila" data-aos="fade-up" data-aos-delay="200">
+                                    <div class="objetivo-cell">
+                                        <div class="objetivo-header">
+                                            <div class="objetivo-numero">03</div>
+                                            <div class="objetivo-icon">
+                                                <i class="fa-solid fa-laptop-code"></i>
+                                            </div>
+                                        </div>
+                                        <h3 class="objetivo-title">Aprovechar las TICs para el Desarrollo de Competencias</h3>
+                                    </div>
+                                    <div class="accion-cell">
+                                        <div class="accion-badge">
+                                            <i class="fa-solid fa-presentation-screen"></i>
+                                            <span>Modelado Visual de Exposición</span>
+                                        </div>
+                                        <p class="accion-text">
+                                            Proporcionar tutoriales y ejemplos (creados con Canva o Genially) sobre cómo grabar un video con fondos limpios, buena iluminación y audio claro, transformando el móvil en una herramienta profesional de presentación.
+                                        </p>
+                                    </div>
+                                </article>
+                                
+                            </div>
+                        </div>
+                        
+                        <!-- Impacto Esperado -->
+                        <div class="impacto-section">
+                            <div class="impacto-icon">
+                                <i class="fa-solid fa-rocket"></i>
+                            </div>
+                            <h3 class="impacto-title">Impacto Esperado</h3>
+                            <p class="impacto-text">
+                                La implementación de esta propuesta permitirá a los estudiantes desarrollar habilidades comunicativas esenciales en un ambiente controlado y de confianza, reduciendo gradualmente el miedo escénico mientras fortalecen su autoconfianza y fluidez verbal mediante el uso estratégico de herramientas tecnológicas familiares.
+                            </p>
+                        </div>
+                        
+                    </section>
+                    
+                </article>
+            </section>
+        </main>
+        
+    </section>
+    <!-- ═══════════════════════════════════════════════════════════
+     🎨 FOOTER ESPECTACULAR - HTML
+     Copia este código al final de CADA página (antes de </body>)
+     ════════════════════════════════════════════════════════════ -->
+
+<!-- Footer Espectacular -->
+<footer class="spectacular-footer">
+    
+    <!-- Animated Background -->
+    <div class="footer-animated-bg">
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <!-- Las partículas se crean con JavaScript -->
+    </div>
+    
+    <!-- Wave Divider -->
+    <div class="footer-wave">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path class="wave-path" d="M0,0 C150,80 350,0 600,50 C850,100 1050,20 1200,80 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.3"/>
+            <path class="wave-path" d="M0,0 C200,60 400,20 600,70 C800,120 1000,40 1200,90 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.2" 
+                  style="animation-duration: 15s; animation-delay: -5s;"/>
+            <defs>
+                <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#42a5f5;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+    
+    <!-- Footer Content -->
+    <div class="footer-content">
+        
+        <!-- Footer Grid -->
+        <div class="footer-grid">
+            
+            <!-- Universidad -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Universidad
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎓</div>
+                    <div class="footer-item-text">Universidad de El Salvador</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏛️</div>
+                    <div class="footer-item-text">Facultad de Ciencias Naturales y Matematicas</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📚</div>
+                    <div class="footer-item-text">Licenciatura en Informática Educativa</div>
+                </div>
+            </div>
+            
+            <!-- Práctica Docente -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    Práctica Docente
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📖</div>
+                    <div class="footer-item-text">Estudios Sociales</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏫</div>
+                    <div class="footer-item-text">Centro Escolar Isidro Menénez de Ahuachapán</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📅</div>
+                    <div class="footer-item-text">Ciclo II - <span class="current-year">2025</span></div>
+                </div>
+            </div>
+            
+            <!-- Información -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Información
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎯</div>
+                    <div class="footer-item-text">Portafolio Digital Docente</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">💼</div>
+                    <div class="footer-item-text">Práctica Profesional</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">✨</div>
+                    <div class="footer-item-text">Evidencias y Reflexiones</div>
+                </div>
+            </div>
+            
+            <!-- Desarrollador -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-code"></i>
+                    Desarrollado por
+                </h3>
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        👨‍💻
+                    </div>
+                    <div class="developer-name">Juan Carlos Balcarcel Pérez</div>
+                    <div class="developer-role">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Estudiante Universidad de El Salvador
+                    </div>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <div class="copyright-text">
+                    <i class="fa-regular fa-copyright copyright-icon"></i>
+                    <span class="current-year">2025</span>
+                    <span>Universidad de El Salvador</span>
+                    <span>•</span>
+                    <span>Práctica Docente</span>
+                </div>
+                
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+</footer>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" title="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+    <script src="script.js"></script>
+    <script src="mejora.js"></script>
+</body>
+</html>

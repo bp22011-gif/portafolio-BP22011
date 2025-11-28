@@ -1,0 +1,311 @@
+/* ===========================================
+   DIAGNÓSTICO EDUCATIVO - NEÓN MODERNO
+=========================================== */
+
+/* ---- Glow general para todos los componentes ---- */
+:root {
+  --neon-blue: #4fc3f7;
+  --neon-purple: #b388ff;
+  --neon-pink: #ff6bd6;
+  --neon-green: #10b981;
+  --glass-dark: rgba(20, 20, 35, 0.55);
+  --glass-light: rgba(255, 255, 255, 0.06);
+}
+
+
+/* ---- Tarjeta del Instituto ---- */
+.instituto-card {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  background: linear-gradient(
+    135deg,
+    rgba(79, 195, 247, 0.15),
+    rgba(179, 136, 255, 0.15)
+  );
+  border-radius: 22px;
+  border: 2px solid rgba(120, 180, 255, 0.35);
+  box-shadow: 0 0 25px rgba(80, 150, 255, 0.35);
+  backdrop-filter: blur(12px);
+  transition: 0.3s ease-in-out;
+}
+
+.instituto-card:hover {
+  box-shadow: 0 0 35px rgba(120, 100, 255, 0.55);
+  border-color: var(--neon-purple);
+}
+
+/* Header */
+.instituto-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Icono */
+.instituto-icon {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, var(--neon-blue), var(--neon-purple));
+  border-radius: 18px;
+  box-shadow: 0 0 22px rgba(120, 150, 255, 0.6);
+  animation: neon-pulse 4s infinite alternate ease-in-out;
+}
+
+.instituto-icon i {
+  color: white;
+  font-size: 2.2em;
+}
+
+/* Título */
+.instituto-title h4 {
+  color: var(--neon-blue);
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-shadow: 0 0 12px rgba(79, 195, 247, 0.8);
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 6px 18px;
+  background: rgba(120, 180, 255, 0.3);
+  border: 1px solid rgba(120, 180, 255, 0.6);
+  border-radius: 20px;
+  color: white;
+  font-size: 1rem;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 0 10px rgba(120, 180, 255, 0.4);
+}
+
+/* ---- Modelo Pedagógico ---- */
+.modelo-pedagogico {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-lg);
+  background: var(--glass-dark);
+  border-radius: 18px;
+  border-left: 4px solid var(--neon-green);
+  box-shadow: 0 0 22px rgba(16, 185, 129, 0.4);
+}
+
+/* Icono rotando */
+.modelo-icon {
+  flex-shrink: 0;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, var(--neon-green), #0d8f63);
+  border-radius: 50%;
+  animation: rotate-slow 8s linear infinite, neon-pulse-green 3.5s infinite alternate;
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.6);
+}
+
+@keyframes neon-pulse-green {
+  from { box-shadow: 0 0 10px #10b981; }
+  to { box-shadow: 0 0 25px #10b981; }
+}
+
+/* Texto */
+.modelo-content h4 {
+  color: var(--neon-green);
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-shadow: 0 0 10px rgba(16, 185, 129, 0.8);
+}
+
+.modelo-content p {
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+  line-height: 1.85;
+}
+
+/* ---- Características del Espacio ---- */
+.caracteristicas-espacio {
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  background: var(--glass-light);
+  border-radius: 18px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
+}
+
+.caracteristicas-espacio h4 {
+  color: var(--neon-purple);
+  font-size: 1.55rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(179, 136, 255, 0.7);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.caracteristicas-espacio h4 i {
+  color: var(--neon-purple);
+}
+
+/* Grid */
+.espacio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--spacing-md);
+}
+
+/* Items */
+.espacio-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+/* Positivo */
+.espacio-item.positivo {
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.25);
+}
+
+.espacio-item.positivo:hover {
+  transform: scale(1.03);
+  background: rgba(16, 185, 129, 0.18);
+}
+
+/* Negativo */
+.espacio-item.negativo {
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.25);
+}
+
+.espacio-item.negativo:hover {
+  transform: scale(1.03);
+  background: rgba(245, 158, 11, 0.18);
+}
+
+/* ---- Instrumentos ---- */
+.instrumentos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-lg);
+}
+
+.instrumento-card {
+  padding: var(--spacing-lg);
+  background: var(--glass-light);
+  border-radius: 22px;
+  border: 2px solid rgba(200, 200, 255, 0.15);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(79, 195, 247, 0.15);
+  transition: all 0.35s ease;
+}
+
+.instrumento-card:hover {
+  border-color: var(--neon-blue);
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(79, 195, 247, 0.45);
+}
+
+/* Encabezado */
+.instrumento-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Número */
+.instrumento-number {
+  width: 50px;
+  height: 50px;
+  background: radial-gradient(circle, var(--neon-blue), var(--neon-purple));
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  border-radius: 14px;
+  box-shadow: 0 0 20px rgba(79, 195, 247, 0.5);
+}
+
+/* Iconos de instrumentos */
+.instrumento-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.2);
+}
+
+.instrumento-icon i {
+  font-size: 1.9em;
+}
+
+/* Colores */
+.instrumento-icon.observacion {
+  background: radial-gradient(circle, #b388ff, #7c3aed);
+}
+
+.instrumento-icon.cuestionario {
+  background: radial-gradient(circle, #ff6bd6, #be185d);
+}
+
+.instrumento-icon.entrevista {
+  background: radial-gradient(circle, #f59e0b, #d97706);
+}
+
+/* Títulos */
+.instrumento-card h4 {
+  color: var(--neon-blue);
+  font-size: 1.55rem;
+  text-shadow: 0 0 10px rgba(79, 195, 247, 0.7);
+}
+
+/* Texto */
+.instrumento-card p {
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.85;
+}
+
+/* Tag */
+.instrumento-tag {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: 8px 16px;
+  background: rgba(120, 180, 255, 0.18);
+  border: 1px solid rgba(120, 180, 255, 0.3);
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 15px rgba(120, 180, 255, 0.25);
+}
+
+.instrumento-tag i {
+  color: var(--neon-blue);
+}
+
+/* ===========================================
+   RESPONSIVE - NEÓN MODERNO
+=========================================== */
+
+@media (max-width: 768px) {
+  .instituto-header { flex-direction: column; text-align: center; }
+  .modelo-pedagogico { flex-direction: column; text-align: center; }
+  .espacio-grid { grid-template-columns: 1fr; }
+}
+
+/* ---- Animaciones globales ---- */
+@keyframes neon-pulse {
+  from { box-shadow: 0 0 12px rgba(120, 120, 255, 0.4); }
+  to   { box-shadow: 0 0 30px rgba(120, 120, 255, 0.7); }
+}

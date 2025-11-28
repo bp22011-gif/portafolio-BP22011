@@ -1,0 +1,252 @@
+/* ===========================================
+   NUEVO DISEÑO: DARK MODE PROFESIONAL
+   Alto contraste, limpio y moderno.
+=========================================== */
+
+/* Variables CSS para el nuevo tema (Deben coincidir) */
+:root {
+  --dark-bg: #1a1a1a;        /* Fondo principal */
+  --card-bg: #282828;        /* Fondo de tarjetas/secciones */
+  --card-border: #444444;    /* Borde de tarjetas */
+  --accent-color: #00bcd4;   /* Color de acento principal (Cyan) */
+  --accent-light: #4dd0e1;
+  --text-color: #ffffff;
+  --text-secondary: #aaaaaa;
+
+  /* Colores para el FODA */
+  --foda-fortalezas: #10b981; /* Verde */
+  --foda-oportunidades: #42a5f5; /* Azul */
+  --foda-debilidades: #f59e0b; /* Naranja */
+  --foda-amenazas: #ef4444; /* Rojo */
+
+  /* Espaciado (Debe coincidir con otros archivos) */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+}
+
+/* ===========================================
+   CARRUSEL FODA CONTAINER
+=========================================== */
+
+.carousel-container {
+  width: 100%;
+  max-width: 1000px; /* Limitar ancho para enfoque */
+  margin: var(--spacing-xl) auto;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.carousel {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  /* Nuevo estilo de tarjeta */
+  background: var(--card-bg);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--card-border);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===========================================
+   CARRUSEL ITEMS (Pestañas)
+=========================================== */
+
+.carousel .item {
+  opacity: 0;
+  width: 100%;
+  display: none;
+  transition: opacity 0.5s ease-in-out;
+  position: relative;
+  flex-direction: column;
+  padding: var(--spacing-xl);
+  min-height: 400px;
+}
+
+.carousel .item.active {
+  opacity: 1;
+  display: flex;
+}
+
+.carousel-image {
+  /* No se usa en este rediseño, pero se mantiene por si hay imágenes */
+  display: none;
+}
+
+.carousel-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    flex-grow: 1;
+}
+
+.foda-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 3px solid; /* El color del borde cambiará por tipo */
+  color: var(--text-color);
+}
+
+.foda-description {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Listas de elementos FODA */
+.foda-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.foda-list-item {
+  padding: 12px 15px;
+  background: var(--dark-bg);
+  border-radius: 5px;
+  font-size: 1.1rem;
+  color: var(--text-color);
+  border-left: 5px solid; /* El color del borde cambiará por tipo */
+  transition: background 0.3s ease;
+}
+
+.foda-list-item:hover {
+    background: #333333;
+}
+
+
+/* ===========================================
+   COLORES Y ESTILOS FODA ESPECÍFICOS
+=========================================== */
+
+/* FORTALEZAS (Verde) */
+.item.fortalezas .foda-title { border-bottom-color: var(--foda-fortalezas); color: var(--foda-fortalezas); }
+.item.fortalezas .foda-list-item { border-left-color: var(--foda-fortalezas); }
+.item.fortalezas .foda-list-item:before { content: "✅"; margin-right: 10px; }
+
+/* OPORTUNIDADES (Azul) */
+.item.oportunidades .foda-title { border-bottom-color: var(--foda-oportunidades); color: var(--foda-oportunidades); }
+.item.oportunidades .foda-list-item { border-left-color: var(--foda-oportunidades); }
+.item.oportunidades .foda-list-item:before { content: "💡"; margin-right: 10px; }
+
+/* DEBILIDADES (Naranja) */
+.item.debilidades .foda-title { border-bottom-color: var(--foda-debilidades); color: var(--foda-debilidades); }
+.item.debilidades .foda-list-item { border-left-color: var(--foda-debilidades); }
+.item.debilidades .foda-list-item:before { content: "⚠️"; margin-right: 10px; }
+
+/* AMENAZAS (Rojo) */
+.item.amenazas .foda-title { border-bottom-color: var(--foda-amenazas); color: var(--foda-amenazas); }
+.item.amenazas .foda-list-item { border-left-color: var(--foda-amenazas); }
+.item.amenazas .foda-list-item:before { content: "❌"; margin-right: 10px; }
+
+/* ===========================================
+   CONTROLES DE NAVEGACIÓN (Botones/Puntos)
+=========================================== */
+
+/* Botones Anterior/Siguiente */
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--accent-color);
+  border: 1px solid var(--accent-color);
+  padding: var(--spacing-sm);
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.carousel-control:hover {
+  background: var(--accent-color);
+  color: var(--dark-bg);
+  box-shadow: 0 0 10px rgba(0, 188, 212, 0.7);
+}
+
+.prev-control { left: -50px; }
+.next-control { right: -50px; }
+
+/* Indicadores de navegación (Puntos) */
+.carousel-indicators {
+  text-align: center;
+  margin-top: var(--spacing-md);
+}
+
+.indicator-dot {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background-color: var(--card-border);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.indicator-dot.active {
+  background-color: var(--accent-color);
+  transform: scale(1.2);
+}
+
+/* ===========================================
+   RESPONSIVE (Ajustes para móviles)
+=========================================== */
+
+@media (max-width: 768px) {
+  .carousel-container {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .carousel .item {
+    padding: var(--spacing-lg);
+  }
+  
+  .foda-title {
+    font-size: 2rem;
+  }
+  
+  .foda-description {
+    font-size: 1.1rem;
+  }
+  
+  .foda-list-item {
+    font-size: 1rem;
+  }
+  
+  .carousel-control {
+    position: static;
+    transform: none;
+    margin: var(--spacing-sm) auto;
+    width: 40%;
+    display: inline-block;
+    border-radius: 8px;
+  }
+  
+  .carousel-controls-wrapper {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--spacing-md);
+  }
+  
+  .prev-control, .next-control { 
+      left: auto; right: auto; 
+  }
+  
+  .carousel-indicators {
+    margin-top: var(--spacing-lg);
+  }
+}

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis FODA - Juan Carlos Balcarcl Pérez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="objetivos.css">
+    <link rel="stylesheet" href="analisis_foda.css">
+</head>
+<body>
+    
+    <!-- App Container -->
+    <section id="app" class="logged-in">
+        
+        <!-- Background -->
+        <section id="app-background">
+            <div id="app-background-image" class="background-image"></div>
+        </section>
+        
+        <!-- Main Menu -->
+        <main id="app-menu">
+            <section id="app-menu-content-wrapper">
+                <article id="app-menu-content">
+                    
+                    <!-- Header con Logo y Hora -->
+                    <header id="app-menu-content-header">
+                        <article class="header-left">
+                            <!-- Logo Universidad -->
+                            <figure class="logo-placeholder small">
+                                <img src="LogoUes.png" alt="Logo Universidad de El Salvador" class="logo-image">
+                            </figure>
+                            <section class="header-info">
+                                <span class="time" id="time-menu">5:45</span>
+                                <span class="university-text">Universidad de El Salvador</span>
+                            </section>
+                        </article>
+                        <article class="header-right">
+                            <a href="index.html" class="user-status-button clear-button">
+                                <i class="fa-solid fa-house"></i>
+                            </a>
+                        </article>
+                    </header>
+                    
+                    <!-- Navigation Bar - Fixed -->
+                    <nav id="main-nav">
+                        <a href="objetivos.html" class="nav-item clear-button">Objetivos de la práctica docente</a>
+                        <a href="planeacion.html" class="nav-item clear-button active">Planeación y organización</a>
+                        <a href="planificaciones.html" class="nav-item clear-button">Planificaciones de clases</a>
+                        <a href="evidencias.html" class="nav-item clear-button">Evidencias de la práctica docente</a>
+                        <a href="diario.html" class="nav-item clear-button">Diario reflexivo semanal</a>
+                        <a href="instrumentos.html" class="nav-item clear-button">Instrumentos aplicados y resultados</a>
+                        <a href="evaluacion.html" class="nav-item clear-button">Evaluación y retroalimentación</a>
+                        <a href="mejora.html" class="nav-item clear-button">Propuesta de mejora</a>
+                        <a href="recursos.html" class="nav-item clear-button">Recursos tecnológicos aplicados</a>
+                      
+                    </nav>
+                    
+                    <!-- Sub Navigation Bar -->
+                    <nav id="sub-nav">
+                        <div class="border-effect"></div>
+                        <ul>
+                            <li id="diagnostico-tab">
+                                <a href="diagnostico_educativo.html" class="sub-nav-link">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9V15C2 20 4 22 9 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M15.5 9.75C16.0523 9.75 16.5 9.30228 16.5 8.75C16.5 8.19772 16.0523 7.75 15.5 7.75C14.9477 7.75 14.5 8.19772 14.5 8.75C14.5 9.30228 14.9477 9.75 15.5 9.75Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8.5 9.75C9.05228 9.75 9.5 9.30228 9.5 8.75C9.5 8.19772 9.05228 7.75 8.5 7.75C7.94772 7.75 7.5 8.19772 7.5 8.75C7.5 9.30228 7.94772 9.75 8.5 9.75Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8.5 13.5H10C10.83 13.5 11.5 14.17 11.5 15C11.5 15.83 10.83 16.5 10 16.5H8.5C7.67 16.5 7 15.83 7 15" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M13.5 16.5C14.7426 16.5 15.75 15.4926 15.75 14.25C15.75 13.0074 14.7426 12 13.5 12C12.2574 12 11.25 13.0074 11.25 14.25C11.25 15.4926 12.2574 16.5 13.5 16.5Z" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Diagnóstico educativo</p>
+                                </a>
+                            </li>
+                            <li id="foda-tab" class="active">
+                                <a href="analisis_foda.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M2 12.98V15C2 20 4 22 9 22H15C20 22 22 20 22 15V9C22 4 20 2 15 2H9C4 2 2 4 2 9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M7.5 11.29L10.59 14.38L16.5 8.46997" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Análisis FODA</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <!-- Content Sections -->
+                    <section id="page-content">
+                        
+                        <!-- Análisis FODA Content -->
+                        <article id="foda-content" class="tab-content active">
+                            <section class="content-section">
+                                <header class="section-header">
+                                    <i class="fa-solid fa-chart-pie"></i>
+                                    <h2 class="section-title">Análisis de Resultados e Interpretación Crítica (FODA)</h2>
+                                </header>
+                                
+                                <!-- Carrusel de Análisis -->
+                                <article class="section-content glass-morphism">
+                                    <h3 class="subsection-title">
+                                        <i class="fa-solid fa-images"></i> 
+                                        Análisis de Resultados
+                                    </h3>
+                                    
+                                  
+                                            
+                                           
+                                            <!-- Slide 3: Uso de Recursos Tecnológicos (Solo Texto) -->
+                                            <div class="item text-slide">
+                                                <div class="text-slide-content">
+                                                    <div class="text-slide-icon">
+                                                        <i class="fa-solid fa-laptop-code"></i>
+                                                    </div>
+                                                    
+                                                    <h4>Utilización de soluciones tecnológicas</h4>
+                                                    <p>A pesar de las carencias en infraestructura, el nivel de incorporación de las TIC es considerable. El alumnado recurre a sus teléfonos inteligentes y a herramientas como WhatsApp y Canvas para organizar sus actividades académicas, lo que evidencia una transición constante hacia el uso de tecnología educativa.</p>
+                                                </div>
+                                            </div>
+                                            
+                                            
+                                            
+                                           
+                                        </div>
+                                        
+                                        <button class="btn prev">
+                                            <i class="fa-solid fa-chevron-left"></i>
+                                        </button>
+                                        <button class="btn next">
+                                            <i class="fa-solid fa-chevron-right"></i>
+                                        </button>
+                                        <div class="dots"></div>
+                                    </div>
+                                </article>
+                                
+                                <!-- Interpretación Crítica (FODA) -->
+                                <article class="section-content glass-morphism">
+                                    <h3 class="subsection-title">
+                                        <i class="fa-solid fa-magnifying-glass-chart"></i> 
+                                        Interpretación reflexiva del análisis FODA
+                                    </h3>
+                                    
+                                    <p class="intro-text">Como parte de mi reflexión docente, elaboré una síntesis de los hallazgos mediante un análisis de Fortalezas, Oportunidades, Debilidades y Amenazas. Este proceso me permitió reconocer no solo la situación actual del aula, sino también identificar posibles líneas de acción para orientar mi práctica pedagógica.
+                                    
+                                    <!-- FODA Grid -->
+                                    <section class="foda-grid">
+                                        <article class="foda-card fortalezas">
+                                            <div class="foda-header">
+                                                
+                                                <h4>Fortalezas</h4>
+                                            </div>
+                                         
+<p><strong>Trabajo Colaborativo:</strong> El grupo muestra una notable habilidad para coordinarse y apoyarse entre sí, fomentando un aprendizaje conjunto más eficaz.</p>
+<p><strong>Competencias Digitales:</strong> Los estudiantes han adquirido destrezas tecnológicas útiles, como la elaboración de presentaciones, la búsqueda de información en línea y el manejo de plataformas educativas.</p>
+<p><strong>Ambiente de Confianza:</strong> Se observa una relación respetuosa y cercana entre el docente y los alumnos, que promueve la participación activa y el intercambio de ideas sin temor a equivocarse.</p>
+
+                                        </article>
+
+                                        <article class="foda-card fortalezas">
+                                            <div class="foda-header">
+                                                
+                                                <h4>DEBILIDADES</h4>
+                                            </div>
+                                            <p><strong>Inseguridad y Temor a Equivocarse:</strong> Aunque el ambiente es positivo, algunos estudiantes se abstienen de intervenir debido a la timidez o al miedo de cometer errores.</p>
+<p><strong>Proceso de Adaptación:</strong> En las primeras fases, la autonomía que exige la metodología de <em>Aula Invertida</em> provoca dificultades de organización en ciertos alumnos.</p>
+<p><strong>Factores Ambientales:</strong> La iluminación excesiva obstaculiza la visibilidad de las proyecciones y la escasa ventilación disminuye la capacidad de concentración.</p>
+
+                                        </article>
+
+                                        <article class="foda-card oportunidades">
+                                            <div class="foda-header">
+                                                
+                                                <h4>Oportunidades</h4>
+                                            </div>
+                                            <p><strong>Implementación de ABP:</strong>La preferencia por lo práctico abre la puerta al Aprendizaje Basado en Proyectos.</p>
+                                            <p><strong>Desarrollo del Pensamiento Crítico:</strong>El ambiente seguro permite introducir debates complejos sin riesgo de conflicto</p>
+                                            <p><strong>Fomento de la Metacognición:</strong>Utilizar la retroalimentación para que los alumnos reflexionen sobre cómo aprenden.</p>
+                                        </article>    
+                                        <article class="foda-card oportunidades">
+                                            <div class="foda-header">
+                                                
+                                                <h4>Amenazas</h4>
+                                            </div>
+                                            <p><strong>Brecha Digital:</strong> La dependencia de dispositivos propios pone en desventaja a estudiantes con recursos limitados.</p>
+                                        </article>                                   
+                                    </section>
+                                </article>
+                            </section>
+                        </article>
+                        
+                    </section>
+                    
+                </article>
+            </section>
+        </main>
+        
+    </section>
+    <!-- ═══════════════════════════════════════════════════════════
+     🎨 FOOTER ESPECTACULAR - HTML
+     Copia este código al final de CADA página (antes de </body>)
+     ════════════════════════════════════════════════════════════ -->
+
+<!-- Footer Espectacular -->
+<footer class="spectacular-footer">
+    
+    <!-- Animated Background -->
+    <div class="footer-animated-bg">
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <!-- Las partículas se crean con JavaScript -->
+    </div>
+    
+    <!-- Wave Divider -->
+    <div class="footer-wave">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path class="wave-path" d="M0,0 C150,80 350,0 600,50 C850,100 1050,20 1200,80 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.3"/>
+            <path class="wave-path" d="M0,0 C200,60 400,20 600,70 C800,120 1000,40 1200,90 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.2" 
+                  style="animation-duration: 15s; animation-delay: -5s;"/>
+            <defs>
+                <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#42a5f5;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+    
+    <!-- Footer Content -->
+    <div class="footer-content">
+        
+        <!-- Footer Grid -->
+        <div class="footer-grid">
+            
+            <!-- Universidad -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Universidad
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎓</div>
+                    <div class="footer-item-text">Universidad de El Salvador</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏛️</div>
+                    <div class="footer-item-text">Facultad de Ciencias Naturales y Matematicas</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📚</div>
+                    <div class="footer-item-text">Licenciatura en Informática Educativa</div>
+                </div>
+            </div>
+            
+            <!-- Práctica Docente -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    Práctica Docente
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📖</div>
+                    <div class="footer-item-text">Estudios Sociales</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏫</div>
+                    <div class="footer-item-text">Centro Escolar Isidro Menéndez de Ahuachapán</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📅</div>
+                    <div class="footer-item-text">Ciclo II - <span class="current-year">2025</span></div>
+                </div>
+            </div>
+            
+            <!-- Información -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Información
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎯</div>
+                    <div class="footer-item-text">Portafolio Digital Docente</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">💼</div>
+                    <div class="footer-item-text">Práctica Profesional</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">✨</div>
+                    <div class="footer-item-text">Evidencias y Reflexiones</div>
+                </div>
+            </div>
+            
+            <!-- Desarrollador -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-code"></i>
+                    Desarrollado por
+                </h3>
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        👨‍💻
+                    </div>
+                    <div class="developer-name">Juan Carlos Balcarcel Pérez</div>
+                    <div class="developer-role">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Estudiante Universidad de El Salvador
+                    </div>
+                </div>
+         
+            </div>
+            
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <div class="copyright-text">
+                    <i class="fa-regular fa-copyright copyright-icon"></i>
+                    <span class="current-year">2025</span>
+                    <span>Universidad de El Salvador</span>
+                    <span>•</span>
+                    <span>Práctica Docente</span>
+                </div>
+       
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+</footer>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" title="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+    <script src="script.js"></script>
+    <script src="objetivos.js"></script>
+    <script src="analisis_foda.js"></script>
+</body>
+</html>

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Instrumentos Aplicados y Resultados - Juan Carlos Balcarcel Pérez BP22011</title>
+
+<!-- Fuentes -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Feather Icons -->
+<script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+<style>
+  /* ==========================
+     PALETA - Futurista Tech Elegante (Azul moderno)
+     ========================== */
+  :root{
+    --bg:#0f1724;
+    --panel: rgba(255,255,255,0.04);
+    --glass: rgba(255,255,255,0.06);
+    --blur: 10px;
+    --accent-1: #0ea5e9; /* cyan */
+    --accent-2: #6d28d9; /* purple */
+    --accent-3: #22c55e; /* green */
+    --muted: #b8c2d3;
+    --card-border: rgba(255,255,255,0.06);
+    --glass-border: rgba(255,255,255,0.08);
+    --glass-highlight: rgba(255,255,255,0.02);
+    --glass-strong: rgba(255,255,255,0.08);
+    --radius: 14px;
+    --shadow: 0 6px 24px rgba(2,6,23,0.6);
+  }
+
+  /* Reset y base */
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:"Inter", "Rubik", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:
+      radial-gradient(1200px 600px at 10% 10%, rgba(13,44,79,0.35), transparent 10%),
+      radial-gradient(900px 400px at 90% 90%, rgba(107,33,168,0.18), transparent 10%),
+      var(--bg);
+    color: #e6eef8;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding-bottom:60px;
+  }
+
+  /* CONTAINER PRINCIPAL */
+  .wrap{
+    width:94%;
+    max-width:1200px;
+    margin:28px auto;
+  }
+
+  /* HEADER */
+  header.site-header{
+    position:relative;
+    border-radius:12px;
+    overflow:hidden;
+    padding:26px 28px;
+    margin-bottom:22px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    box-shadow: var(--shadow);
+    border: 1px solid var(--glass-border);
+  }
+
+  .site-header .top-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+
+  .brand{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+
+  .brand .logo{
+    width:56px;
+    height:56px;
+    border-radius:10px;
+    display:grid;
+    place-items:center;
+    background: linear-gradient(135deg, var(--accent-2), var(--accent-1));
+    box-shadow: 0 6px 18px rgba(13,44,79,0.6);
+    font-weight:700;
+    color:white;
+    font-size:18px;
+  }
+
+  .brand h1{
+    margin:0;
+    font-size:1.25rem;
+    font-weight:700;
+    letter-spacing:0.2px;
+    color: #f8fbff;
+  }
+
+  .brand p{margin:0;font-size:0.9rem;color:var(--muted)}
+
+  /* Light bar animated */
+  .light-bar{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    background:
+      linear-gradient(90deg, transparent 0%, rgba(14,165,233,0.06) 20%, rgba(109,40,217,0.05) 50%, rgba(34,197,94,0.03) 80%, transparent 100%);
+    mix-blend-mode: overlay;
+    animation: slideLight 8s linear infinite;
+    opacity:0.9;
+  }
+  @keyframes slideLight{
+    0%{transform:translateX(-40%)}
+    100%{transform:translateX(40%)}
+  }
+
+  /* NAV (horizontal compact) */
+  nav.app-nav{
+    margin-top:16px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+  nav.app-nav a{
+    display:inline-flex;
+    gap:8px;
+    align-items:center;
+    padding:8px 12px;
+    border-radius:999px;
+    text-decoration:none;
+    color:var(--muted);
+    background:transparent;
+    border:1px solid transparent;
+    font-size:0.92rem;
+    transition: all .25s ease;
+  }
+  nav.app-nav a.active,
+  nav.app-nav a:hover{
+    color:#fff;
+    background: linear-gradient(90deg, rgba(14,165,233,0.08), rgba(109,40,217,0.06));
+    border:1px solid rgba(255,255,255,0.04);
+    transform:translateY(-3px);
+  }
+  nav.app-nav i{opacity:0.9}
+
+  /* HERO / INTRO */
+  .hero{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+    margin:20px 0 28px;
+  }
+  .hero .icon{
+    width:78px;
+    height:78px;
+    border-radius:18px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    display:grid;
+    place-items:center;
+    border:1px solid var(--glass-border);
+    box-shadow: 0 6px 18px rgba(2,6,23,0.5);
+  }
+  .hero h2{margin:0;font-size:1.35rem;color:#fff}
+  .hero p{margin:6px 0 0;color:var(--muted);max-width:86%}
+
+  /* GRID resultados */
+  .results-grid{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:18px;
+    margin-bottom:22px;
+  }
+
+  /* CARD estilo glass + efectos fade-up */
+  .result-card{
+    position:relative;
+    padding:18px;
+    border-radius:var(--radius);
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid var(--glass-border);
+    backdrop-filter: blur(var(--blur));
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    overflow:hidden;
+    transform: translateY(18px);
+    opacity:0;
+    transition: all .6s cubic-bezier(.2,.9,.2,1);
+  }
+
+  /* in-view class toggled by JS */
+  .result-card.in-view{
+    transform: translateY(0);
+    opacity:1;
+  }
+
+  .result-card .rc-top{
+    display:flex;
+    gap:12px;
+    align-items:center;
+  }
+  .result-card .rc-top .icon-wrap{
+    width:54px;height:54px;border-radius:12px;
+    display:grid;place-items:center;
+    background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid var(--glass-strong);
+    transition:transform .28s ease;
+  }
+  /* icon hover animation */
+  .result-card:hover .icon-wrap{transform: translateY(-6px) scale(1.03)}
+
+  .result-card h3{margin:8px 0 6px;color:var(--accent-1);font-size:1.05rem}
+  .result-card p{margin:0;color:var(--muted);line-height:1.6}
+
+  /* mini tags */
+  .result-highlights{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+  .mini-tag{
+    font-size:0.82rem;
+    color: #e6f6ff;
+    background: linear-gradient(90deg, rgba(14,165,233,0.12), rgba(109,40,217,0.08));
+    padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,0.02)
+  }
+
+  /* teacher cards column stack */
+  .teacher-results{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:18px;
+    margin-top:10px;
+  }
+  .teacher-card{
+    padding:16px;border-radius:12px;background:var(--panel);border:1px solid var(--glass-border);
+    backdrop-filter: blur(6px);
+    color:var(--muted);
+  }
+  .teacher-card h3{color:var(--accent-2);margin:0 0 8px;font-size:1rem}
+  .teacher-card p{margin:0;line-height:1.5;color:var(--muted)}
+
+  /* split strengths/difficulties */
+  .teacher-card.split{display:flex;gap:12px}
+  .split-section{flex:1;padding:8px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.02)}
+  .split-header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .split-title{margin:0;color:#fff;font-weight:600}
+  .split-text{color:var(--muted);margin:0;font-size:0.94rem}
+
+  /* conclusion */
+  .conclusion{
+    margin-top:22px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid var(--glass-border)
+  }
+  .conclusion h3{margin:0 0 8px;color:var(--accent-1)}
+  .conclusion p{color:var(--muted);margin:0}
+
+  /* FOOTER */
+  footer.site-footer{
+    margin-top:26px;padding:18px;border-radius:12px;background:linear-gradient(135deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005));border:1px solid var(--glass-border)
+  }
+  .footer-grid{display:flex;gap:18px;flex-wrap:wrap}
+  .footer-section{flex:1;min-width:200px}
+  .footer-title{margin:0 0 8px;color:var(--muted);font-weight:600;font-size:0.95rem}
+  .footer-item{display:flex;align-items:center;gap:8px;color:var(--muted);margin:6px 0}
+
+  /* decorative luminous lines - pseudo elements */
+  .decor-line{
+    position:absolute;left:0;right:0;height:2px;top:6px;opacity:0.12;background:linear-gradient(90deg,var(--accent-2),var(--accent-1),var(--accent-3));
+    filter:blur(6px);
+  }
+
+  /* buttons neon */
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);
+    background:linear-gradient(90deg, rgba(14,165,233,0.08), rgba(109,40,217,0.06));
+    color:#fff;text-decoration:none;font-weight:600;font-size:0.95rem;transition:all .25s ease;
+    box-shadow:0 6px 18px rgba(13,44,79,0.45);
+  }
+  .btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(13,44,79,0.6)}
+  .btn .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(180deg,var(--accent-1),var(--accent-3));box-shadow:0 6px 14px rgba(14,165,233,0.12)}
+
+  /* ICON hover micro-animations (Feather icons in icon-wrap) */
+  .icon-wrap svg{width:22px;height:22px;transition: transform .28s ease, filter .28s ease}
+  .icon-wrap:hover svg{transform: scale(1.12) rotate(-6deg); filter: drop-shadow(0 6px 14px rgba(14,165,233,0.14))}
+
+  /* responsive adjustments */
+  @media (max-width:980px){
+    .results-grid{grid-template-columns: 1fr}
+    .teacher-results{grid-template-columns: 1fr}
+    .hero p{max-width:100%}
+  }
+
+  /* small screen tweaks */
+  @media (max-width:480px){
+    .brand h1{font-size:1.05rem}
+    .brand p{font-size:0.82rem}
+  }
+
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header class="site-header" role="banner" aria-label="Encabezado">
+      <div class="light-bar" aria-hidden="true"></div>
+      <div class="top-row">
+        <div class="brand" title="Universidad de El Salvador">
+          <div class="logo" aria-hidden="true">UES</div>
+          <div>
+            <h1>Instrumentos Aplicados y Resultados</h1>
+            <p>Juan Carlos Balcarcel Pérez — BP22011 · Práctica Docente</p>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;align-items:center">
+          <a class="btn" href="index.html" title="Inicio">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Inicio</span>
+          </a>
+          <a class="btn" href="#instrumentos" title="Ir a instrumentos">Ver Instrumentos</a>
+        </div>
+      </div>
+
+      <!-- NAV -->
+      <nav class="app-nav" aria-label="Navegación principal" style="margin-top:14px">
+        <a href="objetivos.html"><i data-feather="target"></i> Objetivos</a>
+        <a href="planeacion.html"><i data-feather="file-text"></i> Planeación</a>
+        <a href="planificaciones.html"><i data-feather="layers"></i> Planificaciones</a>
+        <a href="evidencias.html"><i data-feather="image"></i> Evidencias</a>
+        <a href="diario.html"><i data-feather="book"></i> Diario</a>
+        <a class="active" href="instrumentos.html"><i data-feather="clipboard"></i> Instrumentos</a>
+        <a href="evaluacion.html"><i data-feather="check-circle"></i> Evaluación</a>
+        <a href="mejora.html"><i data-feather="sliders"></i> Mejora</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="instrumentos" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="icon" aria-hidden="true"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 11l3 3L22 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div>
+          <h2 id="hero-title">Análisis de encuestas a estudiantes y docente</h2>
+          <p>Resultados y síntesis obtenidos a partir de los instrumentos aplicados durante la práctica docente. Docente titular: Licenciada Karen Jeamileth Sánchez.</p>
+        </div>
+      </div>
+
+      <!-- Results Grid -->
+      <div class="results-grid" role="region" aria-label="Resultados de encuestas">
+        <!-- Card 1 -->
+        <article class="result-card" data-animate>
+          <div class="decor-line" aria-hidden="true"></div>
+          <div class="rc-top">
+            <div class="icon-wrap" aria-hidden="true"><i data-feather="sun"></i></div>
+            <div>
+              <h3>Clima y Ambiente</h3>
+              <p>Los estudiantes describieron la dinámica como muy agradable y organizada, percibiendo un entorno seguro y propicio para la participación y la expresión libre.</p>
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <span class="mini-tag"><i data-feather="thumbs-up"></i> Valoración positiva</span>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="result-card" data-animate>
+          <div class="rc-top">
+            <div class="icon-wrap" aria-hidden="true"><i data-feather="play-circle"></i></div>
+            <div>
+              <h3>Valoración de Actividades</h3>
+              <p>Las actividades más valoradas fueron las que promovieron interacción y dinamismo, incluyendo recursos audiovisuales como videos, juegos y presentaciones en diapositivas.</p>
+            </div>
+          </div>
+          <div class="result-highlights">
+            <span class="mini-tag"><i data-feather="video"></i> Videos</span>
+            <span class="mini-tag"><i data-feather="zap"></i> Juegos</span>
+            <span class="mini-tag"><i data-feather="layers"></i> Diapositivas</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="result-card" data-animate>
+          <div class="rc-top">
+            <div class="icon-wrap" aria-hidden="true"><i data-feather="users"></i></div>
+            <div>
+              <h3>Apoyo Docente</h3>
+              <p>Se valoró la cercanía y claridad en la atención del practicante, destacando su disposición a explicar las dudas y brindar acompañamiento individualizado.</p>
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <span class="mini-tag"><i data-feather="heart"></i> Comunicación empática</span>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="result-card" data-animate>
+          <div class="rc-top">
+            <div class="icon-wrap" aria-hidden="true"><i data-feather="users"></i></div>
+            <div>
+              <h3>Trabajo Colaborativo</h3>
+              <p>Las dinámicas grupales se desarrollaron con participación de todos, evidenciando cooperación, responsabilidad compartida y cohesión entre los integrantes.</p>
+            </div>
+          </div>
+          <div style="margin-top:12px">
+            <span class="mini-tag"><i data-feather="check-square"></i> Participación activa</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Encuesta a docente -->
+      <div style="margin-top:6px" aria-label="Encuesta docente">
+        <div class="teacher-results" role="list">
+          <article class="teacher-card" role="listitem" data-animate>
+            <h3>Metodología y Estrategias</h3>
+            <p>La docente titular plantea un enfoque dinámico basado en investigación social, promoviendo trabajos colaborativos, debates y juegos de rol para el análisis y la resolución de problemas.</p>
+          </article>
+
+          <article class="teacher-card" role="listitem" data-animate>
+            <h3>Planificación y Recursos</h3>
+            <p>La planificación combina trabajo autónomo y colaborativo, empleando el modelo de Aula Invertida en ~50% y equilibrando recursos tecnológicos con materiales impresos.</p>
+          </article>
+
+          <article class="teacher-card split" role="listitem" data-animate>
+            <div class="split-section">
+              <div class="split-header"><i data-feather="award"></i><h4 class="split-title">Fortalezas del Grupo</h4></div>
+              <p class="split-text">Análisis, pensamiento crítico y participación activa durante tutorías.</p>
+            </div>
+            <div class="split-section">
+              <div class="split-header"><i data-feather="alert-circle"></i><h4 class="split-title">Dificultades Detectadas</h4></div>
+              <p class="split-text">La inasistencia de algunos estudiantes representa el desafío principal.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Intervención y conclusión -->
+      <div style="margin-top:18px" class="conclusion" aria-labelledby="concl-title">
+        <h3 id="concl-title">Síntesis de Resultados</h3>
+        <p>Los instrumentos aplicados muestran una valoración positiva por parte del estudiantado respecto al ambiente, las actividades y el acompañamiento. La docente enfatiza la necesidad de refuerzo asincrónico y estrategias para mitigar la inasistencia, al tiempo que destaca las fortalezas del grupo.</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer" role="contentinfo" aria-label="Pie de página institucional">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h4 class="footer-title">Universidad</h4>
+          <div class="footer-item"><i data-feather="book"></i> Universidad de El Salvador</div>
+          <div class="footer-item"><i data-feather="book-open"></i> Facultad de Ciencias Naturales y Matemáticas</div>
+          <div class="footer-item"><i data-feather="layers"></i> Licenciatura en Informática Educativa</div>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Práctica</h4>
+          <div class="footer-item"><i data-feather="book"></i> Estudios Sociales</div>
+          <div class="footer-item"><i data-feather="map-pin"></i> Centro Escolar Isidro Menéndez, Ahuachapán</div>
+          <div class="footer-item"><i data-feather="calendar"></i> Ciclo II - 2025</div>
+        </div>
+
+        <div class="footer-section">
+          <h4 class="footer-title">Desarrollado por</h4>
+          <div class="footer-item"><i data-feather="user"></i> Juan Carlos Balcarcel Pérez</div>
+          <div class="footer-item"><i data-feather="award"></i> Estudiante - Universidad de El Salvador</div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts: Feather + Scroll animations + IntersectionObserver -->
+  <script>
+    // Reemplaza Feather Icons
+    feather.replace();
+
+    // Small helper: observe elements with [data-animate] to add .in-view when they enter viewport
+    (function(){
+      const obsOptions = {root:null, rootMargin:'0px 0px -8% 0px', threshold:0.12};
+      const io = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if(e.isIntersecting) {
+            e.target.classList.add('in-view');
+            // optional: unobserve to keep it simple
+            io.unobserve(e.target);
+          }
+        });
+      }, obsOptions);
+
+      document.querySelectorAll('[data-animate]').forEach(el=>{
+        io.observe(el);
+      });
+    })();
+
+    // Micro hover/animation for icon SVGs rendered by feather - add subtle pulse on hover via JS (optional)
+    document.addEventListener('mouseover', (e)=>{
+      const t = e.target.closest('.icon-wrap');
+      if(t) {
+        const svg = t.querySelector('svg');
+        if(svg) svg.style.transform = 'scale(1.12) rotate(-6deg)';
+      }
+    });
+    document.addEventListener('mouseout', (e)=>{
+      const t = e.target.closest('.icon-wrap');
+      if(t) {
+        const svg = t.querySelector('svg');
+        if(svg) svg.style.transform = '';
+      }
+    });
+
+    // small accessibility: focus outlines for keyboard users
+    document.addEventListener('keyup', (e)=>{
+      if(e.key === 'Tab'){
+        document.body.classList.add('user-tabbed');
+      }
+    });
+  </script>
+</body>
+</html>

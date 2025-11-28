@@ -1,0 +1,262 @@
+/* ===========================================
+   SUB NAVIGATION BAR (NEO MODERN + NEÓN)
+=========================================== */
+#sub-nav {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-md);
+  background: rgba(20, 20, 35, 0.55);
+  backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(120, 150, 255, 0.25);
+  border-radius: 22px;
+  margin-bottom: var(--spacing-lg);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  overflow: visible;
+}
+
+/* Border líquido dinámico */
+.border-effect {
+  position: absolute;
+  width: 70px;
+  left: calc(33.33% / 2 - 35px);
+  top: 0;
+  height: 10px;
+  background: linear-gradient(90deg, #4ac8ff, #6b60ff, #a45eff);
+  border-radius: 0 0 18px 18px;
+  filter: drop-shadow(0px 6px 12px rgba(120, 150, 255, 0.6));
+  animation: neonFloat 4s ease-in-out infinite alternate;
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  z-index: 2;
+}
+
+@keyframes neonFloat {
+  0% { transform: translateY(0); opacity: 0.9; }
+  100% { transform: translateY(4px); opacity: 1; }
+}
+
+#sub-nav ul {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 620px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--spacing-sm);
+}
+
+.sub-nav-link {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: var(--spacing-sm);
+  border-radius: 14px;
+  transition: all 0.35s ease;
+  min-height: 88px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.sub-nav-link:hover {
+  background: rgba(120, 150, 255, 0.08);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(120, 150, 255, 0.2);
+}
+
+#sub-nav li p {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.55);
+  transition: 0.3s ease;
+}
+
+#sub-nav li.active p {
+  color: #6b95ff;
+  text-shadow: 0 0 8px rgba(120, 150, 255, 0.6);
+}
+
+/* ICONOS MODERNOS */
+#sub-nav svg {
+  width: 34px;
+  height: 34px;
+  transition: 0.3s ease;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.25));
+}
+
+#sub-nav svg path {
+  stroke: rgba(255, 255, 255, 0.55);
+  transition: 0.3s ease;
+}
+
+#sub-nav li.active svg path {
+  stroke: #6b95ff;
+  filter: drop-shadow(0 0 6px rgba(120, 150, 255, 0.7));
+  stroke-width: 1.4;
+}
+
+/* ===========================================
+   TAB CONTENT
+=========================================== */
+.tab-content {
+  display: none;
+  animation: fadeInUp 0.6s ease forwards;
+}
+.tab-content.active {
+  display: block;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===========================================
+   TITULOS DE SECCIÓN
+=========================================== */
+.subsection-title {
+  font-size: 1.9rem;
+  gap: var(--spacing-sm);
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  color: #e7eaff;
+  text-shadow: 0 0 6px rgba(120,150,255,0.4);
+}
+
+.subsection-title i {
+  font-size: 1.6em;
+  color: #6b95ff;
+  filter: drop-shadow(0 0 6px rgba(120,150,255,0.6));
+}
+
+/* ===========================================
+   OBJETIVOS (NEÓN SUAVE)
+=========================================== */
+.objetivo-item {
+  display: flex;
+  gap: var(--spacing-md);
+  background: rgba(255,255,255,0.03);
+  padding: var(--spacing-md);
+  border-radius: 18px;
+  border-left: 4px solid #6b95ff;
+  transition: 0.35s ease;
+  box-shadow: 0 0 0 transparent;
+}
+
+.objetivo-item:hover {
+  background: rgba(120,150,255,0.08);
+  transform: translateX(6px);
+  box-shadow: 0 0 12px rgba(120,150,255,0.25);
+}
+
+.objetivo-number {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6b95ff, #a45eff);
+  color: white;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(120,150,255,0.3);
+}
+
+/* ===========================================
+   CONTEXTO EDUCATIVO (MEJORADO)
+=========================================== */
+.contexto-item {
+  background: rgba(255,255,255,0.03);
+  border-left: 4px solid #6b95ff;
+  padding: var(--spacing-md);
+  border-radius: 18px;
+  transition: 0.3s ease;
+}
+
+.contexto-item:hover {
+  background: rgba(120,150,255,0.08);
+  transform: translateX(6px);
+}
+
+.contexto-icon {
+  background: linear-gradient(135deg, #4ac8ff, #6b60ff);
+  box-shadow: 0 4px 16px rgba(120,150,255,0.4);
+  border-radius: 14px;
+}
+
+/* ===========================================
+   RECURSOS TECNOLÓGICOS (NUEVO ESTILO)
+=========================================== */
+.recurso-destacado {
+  background: linear-gradient(135deg, rgba(120,150,255,0.12), rgba(100,80,255,0.15));
+  border-radius: 22px;
+  border: 2px solid rgba(120,150,255,0.35);
+  padding: var(--spacing-lg);
+  transition: 0.35s ease;
+  box-shadow: 0 8px 30px rgba(120,150,255,0.2);
+}
+
+.recurso-destacado:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 38px rgba(120,150,255,0.3);
+}
+
+.recurso-card {
+  background: rgba(255,255,255,0.04);
+  border-radius: 18px;
+  border: 1px solid rgba(120,150,255,0.25);
+  transition: 0.35s ease;
+}
+
+.recurso-card:hover {
+  background: rgba(120,150,255,0.08);
+  transform: translateY(-6px);
+  box-shadow: 0 10px 26px rgba(120,150,255,0.25);
+}
+
+/* ICONOS GRANDES */
+.recurso-icon-large,
+.recurso-card-icon {
+  background: linear-gradient(135deg, #4ac8ff, #6b60ff);
+  box-shadow: 0 6px 20px rgba(120,150,255,0.4);
+}
+
+/* ===========================================
+   PLATAFORMAS
+=========================================== */
+.plataforma-item {
+  border-left-width: 5px;
+  border-radius: 16px;
+  padding: var(--spacing-md);
+  transition: 0.35s ease;
+}
+
+.plataforma-item:hover {
+  transform: translateX(10px);
+  box-shadow: 0 10px 28px rgba(255,255,255,0.12);
+}
+
+/* Mismo estilo neón para íconos */
+.plataforma-icon {
+  box-shadow: 0 6px 16px rgba(120,150,255,0.35);
+}
+
+/* ===========================================
+   RESPONSIVE (MEJORADO)
+=========================================== */
+@media (max-width: 768px) {
+  #sub-nav { padding: var(--spacing-sm); }
+  .sub-nav-link { min-height: 70px; }
+  #sub-nav svg { width: 28px; height: 28px; }
+}
+
+@media (max-width: 480px) {
+  .sub-nav-link { min-height: 60px; }
+  #sub-nav svg { width: 22px; height: 22px; }
+  .border-effect { width: 45px; height: 6px; }
+}

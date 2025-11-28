@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaptaciones Realizadas - Juan Carlos Balcarcel Pérez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="objetivos.css">
+    <link rel="stylesheet" href="adaptaciones_realizadas.css">
+</head>
+<body>
+    
+    <!-- App Container -->
+    <section id="app" class="logged-in">
+        
+        <!-- Background -->
+        <section id="app-background">
+            <div id="app-background-image" class="background-image"></div>
+        </section>
+        
+        <!-- Main Menu -->
+        <main id="app-menu">
+            <section id="app-menu-content-wrapper">
+                <article id="app-menu-content">
+                    
+                    <!-- Header con Logo y Hora -->
+                    <header id="app-menu-content-header">
+                        <article class="header-left">
+                            <!-- Logo Universidad -->
+                            <figure class="logo-placeholder small">
+                                <img src="LogoUes.png" alt="Logo Universidad de El Salvador" class="logo-image">
+                            </figure>
+                            <section class="header-info">
+                                <span class="time" id="time-menu">5:45</span>
+                                <span class="university-text">Universidad de El Salvador</span>
+                            </section>
+                        </article>
+                        <article class="header-right">
+                            <a href="index.html" class="user-status-button clear-button">
+                                <i class="fa-solid fa-house"></i>
+                            </a>
+                        </article>
+                    </header>
+                    
+                    <!-- Navigation Bar - Fixed -->
+                    <nav id="main-nav">
+                        <a href="objetivos.html" class="nav-item clear-button">Objetivos de la práctica docente</a>
+                        <a href="planeacion.html" class="nav-item clear-button">Planeación y organización</a>
+                        <a href="planificaciones.html" class="nav-item clear-button active">Planificaciones de clases</a>
+                        <a href="evidencias.html" class="nav-item clear-button">Evidencias de la práctica docente</a>
+                        <a href="diario.html" class="nav-item clear-button">Diario reflexivo semanal</a>
+                        <a href="instrumentos.html" class="nav-item clear-button">Instrumentos aplicados y resultados</a>
+                        <a href="evaluacion.html" class="nav-item clear-button">Evaluación y retroalimentación</a>
+                        <a href="mejora.html" class="nav-item clear-button">Propuesta de mejora</a>
+                        <a href="recursos.html" class="nav-item clear-button">Recursos tecnológicos aplicados</a>
+                        
+                    </nav>
+                    
+                    <!-- Sub Navigation Bar -->
+                    <nav id="sub-nav">
+                        <div class="border-effect"></div>
+                        <ul>
+                            <li id="planificaciones-tab">
+                                <a href="planificaciones.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 11H15M9 15H15M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V7C3 4 4.5 2 8 2H14.5C15.12 2 15.68 2.25 16.12 2.66L19.62 6.16C20.03 6.6 20.25 7.16 20.25 7.78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Planificaciones de clases</p>
+                                </a>
+                            </li>
+                            <li id="adaptaciones-tab" class="active">
+                                <a href="adaptaciones_realizadas.html" class="sub-nav-link">
+                                    <svg class="active-fill" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M8 12H16" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M12 16V8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <p>Adaptaciones realizadas</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    
+                    <!-- Content Section -->
+                    <section id="adaptaciones-content" class="content-section">
+                        
+                        <!-- Hero Header -->
+                        <div class="hero-header">
+                            <div class="hero-icon">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <h1 class="main-title">Adaptaciones Realizadas</h1>
+                            <p class="hero-subtitle">Según necesidades del grupo</p>
+                        </div>
+                        
+                        <!-- Introduction Card -->
+                        <div class="intro-card">
+                            <div class="intro-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <div class="intro-content">
+                                <p class="intro-text">
+                                    Si bien se respetó la rigurosidad de los contenidos curriculares establecidos, identifiqué la necesidad de dinamizar la transmisión de la información para captar la atención de un grupo de estudiantes jóvenes y activos, por ello, las principales adaptaciones se centraron en la innovación de recursos y formatos:
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Adaptations Grid -->
+                        <div class="adaptations-grid">
+                            
+                            <!-- Adaptation 1: Audiovisuales -->
+                            <article class="adaptation-card" data-aos="fade-up">
+                                <div class="card-header">
+                                    <div class="card-icon audiovisual">
+                                        <i class="fa-solid fa-video"></i>
+                                    </div>
+                                    <h2 class="card-title">Incorporación de Estímulos Audiovisuales</h2>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        Para romper con la monotonía de la clase expositiva tradicional, con la licda. integramos la proyección de videos educativos seleccionados, lo que permitió ejemplificar conceptos abstractos (como la entrevista o el proceso de lectura) de manera dinámica, facilitando la comprensión a través de canales visuales y auditivos.
+                                    </p>
+                                </div>
+                                <div class="card-footer">
+                                    <span class="card-tag">
+                                        <i class="fa-solid fa-eye"></i> Visual
+                                    </span>
+                                    <span class="card-tag">
+                                        <i class="fa-solid fa-volume-high"></i> Auditivo
+                                    </span>
+                                </div>
+                            </article>
+                            
+                            <!-- Adaptation 2: Creatividad Digital -->
+                            <article class="adaptation-card" data-aos="fade-up" data-aos-delay="100">
+                                <div class="card-header">
+                                    <div class="card-icon creativity">
+                                        <i class="fa-solid fa-palette"></i>
+                                    </div>
+                                    <h2 class="card-title">Fomento de la Creatividad Digital (Modelado)</h2>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        Al abordar la creación de material de apoyo, no me limité a pedir "un cartel", realicé una adaptación metodológica basada en el modelado, presentando diversos estilos de infografías y presentaciones utilizando herramientas actuales como Canva y Genially. El objetivo fue doble:
+                                    </p>
+                                    <div class="objectives-list">
+                                        <div class="objective-item">
+                                            <span class="objective-number">1</span>
+                                            <p class="objective-text">
+                                                Mostrar que existen múltiples formas estéticas de organizar la información.
+                                            </p>
+                                        </div>
+                                        <div class="objective-item">
+                                            <span class="objective-number">2</span>
+                                            <p class="objective-text">
+                                                Inspirar a los estudiantes a salir de lo convencional, demostrándoles cómo el uso de paletas de colores, tipografías y distribución espacial influye en la calidad de sus propias exposiciones.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-footer">
+                                    <span class="card-tag">
+                                        <i class="fa-brands fa-canva"></i> Canva
+                                    </span>
+                                    <span class="card-tag">
+                                        <i class="fa-solid fa-diagram-project"></i> Genially
+                                    </span>
+                                </div>
+                            </article>
+                            
+                            <!-- Adaptation 3: TICs -->
+                            <article class="adaptation-card" data-aos="fade-up" data-aos-delay="200">
+                                <div class="card-header">
+                                    <div class="card-icon technology">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <h2 class="card-title">Uso Estratégico de TICs</h2>
+                                </div>
+                                <div class="card-body">
+                                    <p class="card-text">
+                                        Aproveché mi propio equipo tecnológico (proyector y laptop) para suplir las carencias del entorno, transformando el aula convencional en un espacio multimedia donde la teoría se visualizaba en tiempo real, adaptándome así a una generación de estudiantes nativos digitales.
+                                    </p>
+                                </div>
+                                <div class="card-footer">
+                                    <span class="card-tag">
+                                        <i class="fa-solid fa-display"></i> Multimedia
+                                    </span>
+                                    <span class="card-tag">
+                                        <i class="fa-solid fa-users"></i> Nativos Digitales
+                                    </span>
+                                </div>
+                            </article>
+                            
+                        </div>
+                        
+                        <!-- Impact Summary -->
+                        <div class="impact-summary">
+                            <div class="summary-icon">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <h3 class="summary-title">Impacto de las Adaptaciones</h3>
+                            <p class="summary-text">
+                                Estas adaptaciones metodológicas permitieron crear un ambiente de aprendizaje dinámico y participativo, donde los estudiantes pudieron conectar mejor con los contenidos curriculares a través de múltiples canales y formatos modernos que se alinean con sus estilos de aprendizaje.
+                            </p>
+                        </div>
+                        
+                    </section>
+                    
+                </article>
+            </section>
+        </main>
+        
+    </section>
+    <!-- ═══════════════════════════════════════════════════════════
+     🎨 FOOTER ESPECTACULAR - HTML
+     Copia este código al final de CADA página (antes de </body>)
+     ════════════════════════════════════════════════════════════ -->
+
+<!-- Footer Espectacular -->
+<footer class="spectacular-footer">
+    
+    <!-- Animated Background -->
+    <div class="footer-animated-bg">
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <div class="footer-circle"></div>
+        <!-- Las partículas se crean con JavaScript -->
+    </div>
+    
+    <!-- Wave Divider -->
+    <div class="footer-wave">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path class="wave-path" d="M0,0 C150,80 350,0 600,50 C850,100 1050,20 1200,80 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.3"/>
+            <path class="wave-path" d="M0,0 C200,60 400,20 600,70 C800,120 1000,40 1200,90 L1200,0 L0,0 Z" 
+                  fill="url(#waveGradient)" opacity="0.2" 
+                  style="animation-duration: 15s; animation-delay: -5s;"/>
+            <defs>
+                <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#42a5f5;stop-opacity:1" />
+                    <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#10b981;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+    
+    <!-- Footer Content -->
+    <div class="footer-content">
+        
+        <!-- Footer Grid -->
+        <div class="footer-grid">
+            
+            <!-- Universidad -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    Universidad
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎓</div>
+                    <div class="footer-item-text">Universidad de El Salvador</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏛️</div>
+                    <div class="footer-item-text">Facultad de Ciencias Naturales y Matematicas</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📚</div>
+                    <div class="footer-item-text">Licenciatura en Informática Educativa</div>
+                </div>
+            </div>
+            
+            <!-- Práctica Docente -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    Práctica Docente
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📖</div>
+                    <div class="footer-item-text">Estudios Sociales</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🏫</div>
+                    <div class="footer-item-text">Centro Escolar Isidro Menéndez de Ahuachapán</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">📅</div>
+                    <div class="footer-item-text">Ciclo II - <span class="current-year">2025</span></div>
+                </div>
+            </div>
+            
+            <!-- Información -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Información
+                </h3>
+                <div class="footer-item">
+                    <div class="footer-item-icon">🎯</div>
+                    <div class="footer-item-text">Portafolio Digital Docente</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">💼</div>
+                    <div class="footer-item-text">Práctica Profesional</div>
+                </div>
+                <div class="footer-item">
+                    <div class="footer-item-icon">✨</div>
+                    <div class="footer-item-text">Evidencias y Reflexiones</div>
+                </div>
+            </div>
+            
+            <!-- Desarrollador -->
+            <div class="footer-section">
+                <h3 class="footer-title">
+                    <i class="fa-solid fa-code"></i>
+                    Desarrollado por
+                </h3>
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        👨‍💻
+                    </div>
+                    <div class="developer-name">Juan Carlos Balcarcel Pérez</div>
+                    <div class="developer-role">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        Estudiante Universidad de El Salvador
+                    </div>
+                </div>
+                
+               
+            </div>
+            
+        </div>
+        
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <div class="copyright-text">
+                    <i class="fa-regular fa-copyright copyright-icon"></i>
+                    <span class="current-year">2025</span>
+                    <span>Universidad de El Salvador</span>
+                    <span>•</span>
+                    <span>Práctica Docente</span>
+                </div>
+                <div class="copyright-text">
+                   
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+</footer>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" title="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+    <script src="adaptaciones_realizadas.js"></script>
+</body>
+</html>

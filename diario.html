@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diario Reflexivo - Práctica Docente</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+  <style>
+    /* PALETA Y ESTILO BASE (MISMO DEL ARCHIVO ANTERIOR) */
+    :root{
+      --bg:#0f1724;
+      --panel: rgba(255,255,255,0.04);
+      --glass: rgba(255,255,255,0.06);
+      --blur: 10px;
+      --accent-1: #0ea5e9;
+      --accent-2: #6d28d9;
+      --accent-3: #22c55e;
+      --muted: #b8c2d3;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(2,6,23,0.6);
+    }
+
+    body{
+      margin:0;
+      font-family:"Inter","Rubik",system-ui;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(13,44,79,0.35), transparent 10%), radial-gradient(900px 400px at 90% 90%, rgba(107,33,168,0.18), transparent 10%), var(--bg);
+      color:#e6eef8;
+    }
+
+    .wrap{
+      width:94%;
+      max-width:1200px;
+      margin:28px auto;
+    }
+
+    /* HEADER CON MENÚ - IGUAL QUE EN EL ARCHIVO ANTERIOR */
+    header.site-header{
+      position:relative;
+      border-radius:12px;
+      padding:26px 28px;
+      margin-bottom:22px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.08);
+      box-shadow: var(--shadow);
+    }
+
+    nav.app-nav{
+      margin-top:16px;
+      display:flex;
+      gap:8px;
+      overflow-x:auto;
+      padding-bottom:4px;
+    }
+
+    nav.app-nav a{
+      padding:10px 18px;
+      border-radius:999px;
+      text-decoration:none;
+      color:var(--muted);
+      border:1px solid transparent;
+      white-space:nowrap;
+      transition:.25s;
+      background:rgba(255,255,255,0.05);
+    }
+
+    nav.app-nav a.active{
+      background:var(--accent-1);
+      color:#fff;
+      font-weight:700;
+    }
+
+    nav.app-nav a:hover{
+      transform:translateY(-3px);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+
+    /* SECCIÓN PRINCIPAL */
+    .hero{
+      display:flex;
+      gap:18px;
+      margin:20px 0 28px;
+    }
+
+    .hero h2{
+      margin:0;
+      font-size:1.4rem;
+      color:#fff;
+    }
+
+    /* TARJETAS DEL DIARIO */
+    .journal-entry{
+      background:var(--panel);
+      border:1px solid rgba(255,255,255,0.08);
+      padding:20px;
+      margin-bottom:18px;
+      border-radius:14px;
+      backdrop-filter:blur(8px);
+      box-shadow:0 6px 22px rgba(13,44,79,0.5);
+    }
+
+    .journal-entry h3{
+      margin:0 0 10px;
+      color:var(--accent-1);
+    }
+
+    .journal-entry p{
+      margin:0;
+      line-height:1.6;
+      color:var(--muted);
+    }
+
+    /* FOOTER */
+    footer.site-footer{
+      margin-top:32px;
+      padding:20px;
+      border-radius:12px;
+      text-align:center;
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.06);
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+  <!-- ENCABEZADO Y MENÚ -->
+  <header class="site-header">
+    <h1>Diario Reflexivo de Práctica Docente</h1>
+    <p><strong>Centro Escolar Isidro Menéndez de Ahuachapán</strong><br>
+    Asignatura: <strong>Estudios Sociales</strong></p>
+
+    <nav class="app-nav">
+      <a href="index.html">Objetivos de la práctica docente</a>
+      <a href="planeacion.html">Planeación y organización</a>
+      <a href="planificaciones.html">Planificaciones de clases</a>
+      <a href="evidencias.html">Evidencias de la práctica docente</a>
+      <a href="diario.html" class="active">Diario reflexivo</a>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO DEL DIARIO -->
+  <section class="hero">
+    <div>
+      <h2>Registro reflexivo de experiencias durante la práctica docente</h2>
+      <p>Análisis personal de vivencias, aprendizajes, desafíos y crecimiento profesional.</p>
+    </div>
+  </section>
+
+  <!-- EJEMPLOS DE ENTRADAS DEL DIARIO -->
+  <div class="journal-entry">
+    <h3>Reflexión 1</h3>
+    <p>
+      Durante la jornada pude observar la importancia del manejo adecuado del grupo. La participación activa de los estudiantes permitió desarrollar la clase de manera fluida y dinámica, fortaleciendo mi seguridad como docente en formación.
+    </p>
+  </div>
+
+  <div class="journal-entry">
+    <h3>Reflexión 2</h3>
+    <p>
+      Identifiqué la necesidad de aplicar estrategias diferenciadas para atender distintos ritmos de aprendizaje. Este descubrimiento refuerza mi compromiso con la mejora continua y la adaptación pedagógica.
+    </p>
+  </div>
+
+  <div class="journal-entry">
+    <h3>Reflexión 3</h3>
+    <p>
+      La retroalimentación recibida por parte de la Licenciada Karen Jeamileth Sánchez contribuyó significativamente a fortalecer mi desempeño y comprensión del rol docente dentro del aula.
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Desarrollado por: <strong>Juan Carlos Balcarcel Pérez — BP22011</strong></p>
+  </footer>
+
+</div>
+
+<script>
+  feather.replace();
+</script>
+
+</body>
+</html>

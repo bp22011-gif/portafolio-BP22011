@@ -1,0 +1,439 @@
+/* ===========================================
+   NUEVO DISEÑO: DARK MODE PROFESIONAL
+   Alto contraste, limpio y moderno.
+=========================================== */
+
+/* Variables CSS para el nuevo tema */
+:root {
+  --dark-bg: #1a1a1a;        /* Fondo principal */
+  --card-bg: #282828;        /* Fondo de tarjetas/secciones */
+  --card-border: #444444;    /* Borde de tarjetas */
+  --accent-color: #00bcd4;   /* Color de acento principal (Cyan) */
+  --accent-light: #4dd0e1;
+  --text-color: #ffffff;
+  --text-secondary: #aaaaaa;
+
+  /* Espaciado (Manteniendo el espaciado para la estructura) */
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 20px;
+  --spacing-lg: 32px;
+  --spacing-xl: 48px;
+  --spacing-2xl: 64px;
+}
+
+/* El fondo principal de la aplicación debería ser más oscuro */
+/* (Asegúrate de que el body/html en index.css o global tenga un fondo oscuro, por ejemplo, #121212) */
+
+/* ===========================================
+   CONTENT SECTION
+=========================================== */
+
+.content-section {
+  width: 100%;
+  max-width: 1200px; /* Ancho ajustado para mayor enfoque */
+  margin: var(--spacing-xl) auto;
+  padding: 0 var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* ===========================================
+   HERO HEADER (Banner principal)
+=========================================== */
+
+.hero-header {
+  text-align: center;
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  background: var(--card-bg); /* Fondo sólido */
+  border-radius: 10px; /* Esquinas más definidas */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--accent-color); /* Borde de acento fuerte */
+  backdrop-filter: none; /* Eliminar el efecto de cristal/blur */
+}
+
+.hero-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto var(--spacing-lg);
+  background: var(--accent-color);
+  border-radius: 10px; /* Forma más cuadrada */
+  box-shadow: 0 5px 20px rgba(0, 188, 212, 0.6);
+  animation: none; /* Eliminar animación de brillo */
+}
+
+.hero-icon i {
+  font-size: 2.5rem;
+  color: var(--dark-bg); /* Color oscuro para el icono */
+}
+
+.main-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--accent-color); /* Color de acento para el título */
+  margin: 0 0 var(--spacing-sm);
+  text-shadow: none; /* Eliminar sombra de texto */
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* ===========================================
+   VALORACIÓN GENERAL SECTION
+=========================================== */
+.valoracion-section {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: var(--spacing-xl);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  backdrop-filter: none;
+}
+
+.valoracion-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  background: var(--accent-light); /* Fondo sólido de acento */
+  border-radius: 5px; /* Bordes afilados */
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--dark-bg);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.valoracion-text.highlight {
+  padding: var(--spacing-lg);
+  background: var(--dark-bg); /* Fondo de texto oscuro para mayor contraste */
+  border-radius: 8px;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: var(--text-color);
+  border-left: 5px solid var(--accent-color); /* Línea de acento fuerte */
+}
+
+/* Caracteristicas Grid */
+.caracteristicas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-xl);
+}
+
+.caracteristica-item {
+  padding: var(--spacing-lg);
+  background: var(--dark-bg);
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.caracteristica-item:hover {
+  transform: translateY(-5px);
+  background: #333333; /* Color más claro en hover */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  border-color: var(--accent-color); /* Borde de acento en hover */
+}
+
+.caracteristica-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  background: var(--accent-color);
+  border-radius: 5px;
+  box-shadow: 0 5px 15px rgba(0, 188, 212, 0.4);
+}
+
+.caracteristica-icon i {
+  color: var(--dark-bg);
+}
+
+.caracteristica-title {
+  color: var(--accent-light);
+}
+
+.caracteristica-text {
+  color: var(--text-secondary);
+}
+
+/* ===========================================
+   RECONOCIMIENTOS SECTION (Testimonios)
+=========================================== */
+
+.reconocimientos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--spacing-xl);
+}
+
+.reconocimiento-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: var(--spacing-xl);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.reconocimiento-card.estudiante {
+  border-left: 5px solid #10b981; /* Borde verde para estudiante */
+}
+
+.reconocimiento-card.supervisor {
+  border-left: 5px solid #8b5cf6; /* Borde morado para supervisor */
+}
+
+.reconocimiento-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.reconocimiento-text {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin: var(--spacing-lg) 0;
+  font-style: italic;
+}
+
+.aspectos-destacados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: var(--spacing-md);
+}
+
+.aspecto-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background: var(--dark-bg);
+  border-radius: 5px;
+  border: 1px solid var(--card-border);
+  font-size: 1.1rem;
+  color: var(--text-color);
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+.aspecto-tag i {
+  color: var(--accent-color); /* Unificar color de icono de check */
+}
+
+/* ===========================================
+   CONVICCIÓN SECTION (Bloque Final)
+=========================================== */
+.conviccion-section {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: var(--spacing-2xl);
+  text-align: center;
+  border: 2px solid var(--accent-color);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  backdrop-filter: none;
+}
+
+.conviccion-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto var(--spacing-lg);
+  background: var(--accent-color);
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(0, 188, 212, 0.6);
+}
+
+.conviccion-icon i {
+  font-size: 3rem;
+  color: var(--dark-bg);
+}
+
+.conviccion-title {
+  color: var(--accent-light);
+  font-size: 2.5rem;
+}
+
+.conviccion-text {
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.transformacion-visual {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.transformacion-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.transformacion-icon {
+  width: 70px;
+  height: 70px;
+  background: var(--dark-bg);
+  border-radius: 10px;
+  border: 2px solid var(--accent-color);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.transformacion-icon i {
+  color: var(--accent-color);
+  font-size: 2.5rem;
+}
+
+.transformacion-text {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--text-color);
+  border-bottom: 2px dotted var(--accent-color);
+  padding-bottom: 5px;
+}
+
+.flecha {
+  width: 30px;
+  margin-top: 40px;
+}
+
+.flecha i {
+  font-size: 2.5rem;
+  color: var(--accent-color);
+}
+
+/* ===========================================
+   ESTILOS GENERALES DE SECCIÓN (Para otras páginas)
+=========================================== */
+
+.justificacion-section,
+.objetivos-acciones-section,
+.impacto-section {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: var(--spacing-xl);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  backdrop-filter: none;
+}
+
+.section-icon {
+  background: var(--accent-color);
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 188, 212, 0.5);
+}
+
+.section-icon i {
+  color: var(--dark-bg);
+}
+
+.section-title {
+  color: var(--accent-light);
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+}
+
+/* ===========================================
+   IMPACTO SECTION (Bloque Naranja)
+=========================================== */
+.impacto-section {
+    background: var(--card-bg);
+    border: 2px solid #f59e0b; /* Borde naranja de contraste */
+}
+
+.impacto-icon {
+    background: #f59e0b;
+    box-shadow: 0 5px 20px rgba(245, 158, 11, 0.6);
+}
+
+.impacto-icon i {
+    color: var(--dark-bg);
+}
+
+.impacto-item {
+    background: var(--dark-bg);
+    border: 1px solid var(--card-border);
+    border-top: 5px solid #f59e0b;
+}
+
+.impacto-item:hover {
+    border-color: #f59e0b;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.impacto-numero {
+    color: #f59e0b;
+}
+
+.impacto-texto {
+    color: var(--text-secondary);
+}
+
+/* ===========================================
+   RESPONSIVE (Ajustes para móviles)
+=========================================== */
+
+@media (max-width: 1024px) {
+  .reconocimientos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-header {
+    padding: var(--spacing-lg);
+  }
+  .main-title {
+    font-size: 2.5rem;
+  }
+  .hero-subtitle {
+    font-size: 1.3rem;
+  }
+  .hero-icon {
+    width: 70px;
+    height: 70px;
+  }
+  .hero-icon i {
+    font-size: 2rem;
+  }
+  
+  .valoracion-text.highlight {
+    font-size: 1.3rem;
+  }
+  
+  .caracteristicas-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .reconocimiento-card {
+    padding: var(--spacing-md);
+  }
+  .reconocimiento-text {
+    font-size: 1.3rem;
+  }
+  
+  .conviccion-section {
+    padding: var(--spacing-xl);
+  }
+  .transformacion-visual {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  .flecha {
+    transform: rotate(90deg);
+    margin: 10px 0;
+  }
+}

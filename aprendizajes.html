@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprendizajes Obtenidos</title>
+
+<!-- Fuente y Estilos Base -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* --------------------- */
+/* ESTILO GLOBAL */
+/* --------------------- */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(180deg, #0c111b, #18222f, #0c111b);
+    color: #ffffff;
+}
+
+/* Fondo con imagen suave */
+.hero-bg {
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+}
+
+.hero-bg h1 {
+    font-size: 42px;
+    font-weight: 700;
+    text-shadow: 0 0 18px rgba(0, 195, 255, 0.8);
+}
+
+/* --------------------- */
+/* MENÚ SUPERIOR (el de la imagen) */
+/* --------------------- */
+
+.nav-container {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 18px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-menu {
+    display: inline-flex;
+    gap: 14px;
+}
+
+.nav-menu a {
+    padding: 12px 26px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #dce7f7;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.12);
+    transition: 0.25s;
+}
+
+.nav-menu a:hover {
+    background: rgba(0,195,255,0.18);
+    color: #fff;
+    box-shadow: 0 0 10px rgba(0,195,255,0.4);
+}
+
+.nav-menu a.active {
+    background: rgba(0,140,255,0.85);
+    color: #fff;
+    box-shadow: 0 0 14px rgba(0,140,255,0.55);
+}
+
+/* --------------------- */
+/* MENÚ DE SECCIONES INTERNAS */
+/* --------------------- */
+
+.section-nav {
+    margin: 35px auto;
+    max-width: 900px;
+    padding: 28px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(14px);
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.section-nav a {
+    text-align: center;
+    flex: 1;
+    color: #cdd6e5;
+    font-weight: 600;
+    font-size: 18px;
+    transition: 0.25s;
+}
+
+.section-nav a:hover {
+    color: #00c8ff;
+}
+
+.section-nav a.active {
+    color: #2ea8ff;
+}
+
+/* --------------------- */
+/* TARJETAS DE APRENDIZAJES */
+/* --------------------- */
+
+.content-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.07);
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(0,195,255,0.35);
+}
+
+.card h2 {
+    color: #4db8ff;
+}
+
+/* --------------------- */
+/* FOOTER ESPECTACULAR */
+/* --------------------- */
+
+footer {
+    margin-top: 60px;
+    padding: 45px;
+    text-align: center;
+    background: rgba(255,255,255,0.05);
+    border-top: 1px solid rgba(255,255,255,0.09);
+    backdrop-filter: blur(10px);
+    color: #d1d9e8;
+    font-size: 15px;
+}
+
+/* --------------------- */
+/* SCROLL TOP */
+/* --------------------- */
+
+#topBtn {
+    position: fixed;
+    bottom: 26px;
+    right: 26px;
+    padding: 14px 18px;
+    font-size: 18px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(0,170,255,0.9);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,195,255,0.6);
+    transition: 0.25s;
+    display: none;
+}
+
+#topBtn:hover {
+    transform: scale(1.12);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero-bg">
+    <h1>Aprendizajes Obtenidos</h1>
+</div>
+
+<!-- MENÚ PRINCIPAL -->
+<div class="nav-container">
+    <div class="nav-menu">
+        <a href="objetivos.html">Objetivos de la práctica docente</a>
+        <a href="planeacion.html">Planeación y organización</a>
+        <a href="planificaciones.html">Planificaciones de clases</a>
+        <a href="evidencias.html">Evidencias de la práctica docente</a>
+        <a href="diario.html">Diario reflexivo</a>
+        <a href="#" class="active">Aprendizajes obtenidos</a>
+    </div>
+</div>
+
+<!-- SUBMENÚ -->
+<div class="section-nav">
+    <a href="diario.html">Actividades realizadas</a>
+    <a href="retos.html">Retos enfrentados y soluciones</a>
+    <a class="active">Aprendizajes obtenidos</a>
+</div>
+
+<!-- CONTENIDO PRINCIPAL -->
+<div class="content-section">
+
+    <div class="card">
+        <h2>✅ Crecimiento Profesional</h2>
+        <p>Desarrollé competencias pedagógicas aplicadas al aula real, fortaleciendo mi seguridad, liderazgo y manejo de grupo.</p>
+    </div>
+
+    <div class="card">
+        <h2>✅ Dominio de estrategias didácticas</h2>
+        <p>Aprendí a diseñar actividades estructuradas, motivadoras y adaptadas a los ritmos de aprendizaje de los estudiantes.</p>
+    </div>
+
+    <div class="card">
+        <h2>✅ Evaluación y retroalimentación efectiva</h2>
+        <p>Logré aplicar instrumentos de evaluación claros y funcionales, acompañados de retroalimentación constructiva.</p>
+    </div>
+
+    <div class="card">
+        <h2>✅ Integración de recursos TIC</h2>
+        <p>Usé herramientas digitales para fortalecer el proceso educativo y mejorar la participación del alumnado.</p>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    Informe de práctica docente — Universidad pedagógica — 2025<br>
+    Elaborado como evidencia académica del proceso formativo
+</footer>
+
+<!-- BOTÓN TOP -->
+<button onclick="window.scrollTo({top:0,behavior:'smooth'})" id="topBtn">↑</button>
+
+<script>
+window.onscroll = () => {
+    document.getElementById("topBtn").style.display =
+        window.pageYOffset > 200 ? "block" : "none";
+};
+</script>
+
+</body>
+</html>

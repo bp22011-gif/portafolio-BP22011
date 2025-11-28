@@ -1,0 +1,112 @@
+/* ------------------------------ */
+/* FOOTER FUTURISTA Y ELEGANTE    */
+/* ------------------------------ */
+
+footer {
+  background: linear-gradient(145deg, #0a0f24, #0e1633);
+  padding: 50px 0;
+  color: #fff;
+  position: relative;
+  box-shadow: 0 -5px 20px rgba(0, 255, 255, 0.2);
+  border-top: 2px solid rgba(0, 255, 255, 0.4);
+}
+
+/* Línea luminosa animada */
+footer::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: cyan;
+  animation: lineGrow 3s ease-in-out infinite alternate;
+}
+
+@keyframes lineGrow {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Contenedor principal */
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+}
+
+/* Títulos de sección */
+.footer-title {
+  font-size: 19px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: cyan;
+  text-shadow: 0 0 10px cyan;
+}
+
+/* Enlaces */
+.footer-links a {
+  color: #fff;
+  display: block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+  opacity: 0.8;
+}
+
+.footer-links a:hover {
+  color: cyan;
+  opacity: 1;
+  text-shadow: 0 0 10px cyan;
+  transform: translateX(5px);
+}
+
+/* Iconos sociales */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  background: rgba(0, 255, 255, 0.15);
+  padding: 12px;
+  border-radius: 50%;
+  display: inline-flex;
+  font-size: 18px;
+  transition: 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.social-icons a:hover {
+  background: cyan;
+  color: #000;
+  border-color: #00ffff;
+  box-shadow: 0 0 15px cyan;
+  transform: scale(1.15);
+}
+
+/* Copyright */
+footer .copyright {
+  text-align: center;
+  margin-top: 35px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(0, 255, 255, 0.2);
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  footer {
+    text-align: center;
+  }
+  
+  .social-icons {
+    justify-content: center;
+  }
+}
